@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% from "_macros.html" import thermo, var %}
+{% block titre %}{{ t("Buzz par secteur","Buzz by sector") }}{% endblock %}
+{% block desc %}{{ t("Quels secteurs attirent l'attention sur les réseaux sociaux aujourd'hui, et quels titres mènent le mouvement.","Which sectors are drawing attention on social media today, and which stocks are leading.") }}{% endblock %}
+{% block corps %}
+<div class="cadre bloc">
+  <h1>{{ t("Le buzz par secteur","Buzz by sector") }}</h1>
+  <p class="intro">{{ t("Du plus bruyant au plus calme. Quand plusieurs titres d'un même secteur accélèrent ensemble, c'est souvent le thème qui attire l'attention, plus que la société.","From loudest to quietest. When several stocks in a sector pick up together, it is often the theme drawing attention rather than the company.") }}</p>
+  {% for s in secteurs %}
+  <section class="secteur" id="{{ s.slug }}">
+    <div><h2>{{ industrie(s.ind) }}</h2><p>{{ t("Buzz moyen","Average buzz") }} <b>{{ f.nombre(s.moy, 1) }}</b></p><p>{{ t("Variation moyenne sur 1 mois","Average 1-month change") }} <b>{{ var(s.chg1m, f) }}</b></p><p>{% if s.actifs %}{{ s.actifs|length }} {{ t("sur","of") }} {{ s.xs|length }} {{ t("en accélération","picking up") }}{% else %}{{ t("Aucune accélération","Nothing picking up") }}{% endif %}</p></div>
+    <ul>{% for x in s.xs %}<li><a href="{{ lien('titres', '', x.page) }}"><b>{{ x.t }}</b> {{ x.nom }}</a>{{ thermo(x.thermo, t) }}{{ var(x.chg1m, f) }}</li>{% endfor %}</ul>
+  </section>
+  {% endfor %}
+</div>
+{% endblock %}

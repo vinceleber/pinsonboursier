@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% from "_macros.html" import var %}
+{% set j = marche.daily[-1] %}
+{% block titre %}{{ t("Météo du marché","Market weather") }}{% endblock %}
+{% block desc %}{{ t("Indice Fear & Greed, VIX, S&P 500, Nasdaq, TSX et cryptomonnaies : l'humeur du marché en un coup d'œil.","Fear & Greed index, VIX, S&P 500, Nasdaq, TSX and crypto: market mood at a glance.") }}{% endblock %}
+{% block corps %}
+<div class="cadre bloc">
+  <h1>{{ meteo_txt }}{% if fg is not none %}{{ t(" sur le nid"," over the nest") }}{% endif %}</h1>
+  <p class="intro">{% if fg is not none %}{{ t("L'indice Fear & Greed est à " ~ fg ~ " sur 100" ~ (" (relevé du " ~ f.date(fg_date, False) ~ ")" if fg_date != radar.date else "") ~ ". Plus il est bas, plus les investisseurs ont peur.","The Fear & Greed index is at " ~ fg ~ " out of 100" ~ (" (as of " ~ f.date(fg_date, False) ~ ")" if fg_date != radar.date else "") ~ ". The lower it is, the more fearful investors are.") }}{% else %}{{ t("L'indice Fear & Greed n'a pas répondu pour ce relevé.","The Fear & Greed index was unavailable for this reading.") }}{% endif %}</p>
+  <dl class="chiffres clairs">
+    {% for k, nom in [("SP500","S&P 500"),("NASDAQ","Nasdaq"),("TSX","TSX"),("VIX",t("VIX, nervosité","VIX, volatility"))] %}{% if marche.idx[k] %}{% set v = marche.idx[k].v %}
+    <div><dt>{{ nom }}</dt><dd>{{ f.nombre(v[-1], 2 if k == "VIX" else 0) }}</dd><dd class="note">{{ f.pct((v[-1] / v[-2] - 1) * 100) }}, {{ f.date(marche.idx[k].d[-1], False) }}</dd></div>{% endif %}{% endfor %}
+    <div><dt>{{ t("Titres suivis au-dessus de leur MM200","Tracked stocks above their 200-day average") }}</dt><dd>{{ f.pct(j.pct200, 0, False) }}</dd></div>
+  </dl>
+  <section>
+    <div class="tete-graphe"><h2>{{ t("Peur et avidité","Fear and greed") }}</h2></div>
+    <div class="graphe" data-src="{{ rac }}donnees/marche.json" data-type="fg" data-noms="{{ t('Actions (CNN)|Crypto (Alternative.me)','Stocks (CNN)|Crypto (Alternative.me)') }}"></div>
+  </section>
+  <section>
+    <div class="tete-graphe"><h2>{{ t("Les indices depuis un an","Indexes over the past year") }}</h2></div>
+    <p>{{ t("Variation en pourcentage depuis le début de la période.","Percentage change since the start of the period.") }}</p>
+    <div class="graphe" data-src="{{ rac }}donnees/marche.json" data-type="indices" data-noms="S&amp;P 500|Nasdaq|TSX"></div>
+  </section>
+  {% if marche.crypto %}
+  <section>
+    <h2>{{ t("Cryptomonnaies","Crypto") }}</h2>
+    <table class="simple"><thead><tr><th>{{ t("Actif","Asset") }}</th><th class="n">{{ t("Prix (USD)","Price (USD)") }}</th><th class="n">{{ t("24 heures","24 hours") }}</th></tr></thead><tbody>
+    {% for k, v in marche.crypto.items() %}<tr><td><b>{{ k }}</b></td><td class="n">{{ f.prix(v.price) }}</td><td class="n">{{ var(v.chg_24h, f) }}</td></tr>{% endfor %}</tbody></table>
+  </section>
+  {% endif %}
+</div>
+{% endblock %}

@@ -1,7 +1,7 @@
 """
 collecte.py — Radar social du site public : interroge les sources, calcule le radar, écrit docs/data/radar.json.
 
-Le rendu HTML (bot/site/build.py) lit ensuite ce fichier et ceux de la plate-forme : il ne fait aucun appel réseau.
+Le rendu HTML (bot/web/build.py) lit ensuite ce fichier et ceux de la plate-forme : il ne fait aucun appel réseau.
 """
 import json
 from pathlib import Path

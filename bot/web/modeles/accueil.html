@@ -1,0 +1,105 @@
+{% extends "base.html" %}
+{% from "_macros.html" import thermo, var, nom %}
+{% set tete = tous | rejectattr("thermo", "lt", 2) | list %}
+{% set trois = tete[:3] | map(attribute="t") | list %}
+{% block titre %}{{ t("Radar du social investing","Social investing radar") }}{% endblock %}
+{% block desc %}{{ t("Les titres dont on parle le plus sur Reddit, StockTwits, Bluesky et ailleurs, et ceux qui commencent à attirer l'attention. Bourses canadienne et américaines, mis à jour chaque jour de bourse.","The stocks people talk about most on Reddit, StockTwits, Bluesky and beyond, and the ones starting to draw attention. Canadian and U.S. markets, updated every trading day.") }}{% endblock %}
+{% block corps %}
+<section class="heros">
+  <div class="cadre">
+    <div class="propos">
+      <h1>{% if trois %}{{ t(f.liste(trois) ~ (" font" if trois|length > 1 else " fait") ~ " gazouiller les réseaux", f.liste(trois) ~ (" have" if trois|length > 1 else " has") ~ " social media chirping") }}{% else %}{{ t("Les réseaux sont tranquilles aujourd'hui","Social media is quiet today") }}{% endif %}</h1>
+      <p class="chapo">{{ t("Pinpin écoute Reddit, StockTwits, Bluesky, Wikipédia et les nouvelles pour repérer les titres qui attirent l'attention, idéalement avant la foule.","Pinpin listens to Reddit, StockTwits, Bluesky, Wikipedia and the news to spot stocks drawing attention, ideally before the crowd does.") }}</p>
+      <dl class="chiffres">
+        <div><dt>{{ t("Météo du nid","Market weather") }}</dt><dd>{{ meteo_txt }}</dd>{% if fg is not none %}<dd class="note">Fear &amp; Greed {{ t("à","at") }} {{ fg }}{% if fg_date != radar.date %} ({{ f.date(fg_date, False) }}){% endif %}</dd>{% endif %}</div>
+        <div><dt>{{ t("Signaux précoces","Early signals") }}</dt><dd>{{ precoces | length }}</dd><dd class="note">{{ t("sur","of") }} {{ titres | length }} {{ t("titres suivis","stocks tracked") }}</dd></div>
+        <div><dt>{{ t("En surchauffe","Overheating") }}</dt><dd>{{ vigilance | length }}</dd><dd class="note">{{ t("en vigilance orange ou rouge","on orange or red alert") }}</dd></div>
+      </dl>
+      <p class="maj">{{ t("Relevé du " ~ f.date(radar.date), "Reading from " ~ f.date(radar.date)) }}</p>
+    </div>
+    <figure class="ecran">
+      <svg viewBox="0 0 500 500" role="group" aria-label="{{ t('Radar : les titres les plus discutés sont au centre','Radar: the most discussed stocks sit at the centre') }}">
+        <circle cx="250" cy="250" r="236" fill="#0F3057"/><circle cx="250" cy="250" r="170" fill="#123A67"/><circle cx="250" cy="250" r="104" fill="#164677"/>
+        <g fill="none" stroke="#3FC795" stroke-opacity=".35"><circle cx="250" cy="250" r="236"/><circle cx="250" cy="250" r="170"/><circle cx="250" cy="250" r="104"/><path d="M250 14v472M14 250h472"/></g>
+        <path class="faisceau" d="M250 250 250 14A236 236 0 0 1 368 45.6Z" fill="#3FC795" fill-opacity=".18"/>
+        <circle cx="250" cy="250" r="4" fill="#3FC795"/>
+        {% for b in blips %}
+        {% if b.page %}<a href="{{ lien('titres', '', b.page) }}">{% endif %}
+        <g class="blip {{ b.genre }}"><circle cx="{{ b.x }}" cy="{{ b.y }}" r="{{ b.r }}"/><text x="{{ b.x }}" y="{{ b.y + b.r + 15 }}" text-anchor="middle">{{ b.t }}</text></g>
+        {% if b.page %}</a>{% endif %}
+        {% endfor %}
+        <path d="M-6 470Q90 452 214 474" stroke="#7A5C3E" stroke-width="11" fill="none" stroke-linecap="round"/>
+        <g transform="translate(214 268) scale(-.93 .93)">{% include "_pinpin.svg" %}</g>
+      </svg>
+      <figcaption><span class="cle chaud">{{ t("Gazouille fort","Loud") }}</span><span class="cle precoce">{{ t("Signal précoce","Early signal") }}</span><span class="cle suivi">{{ t("Sur le radar","On the radar") }}</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="cadre bloc">
+  <h2>{{ t("Ça gazouille fort","Making the most noise") }}</h2>
+  <p>{{ t("Classés selon le thermomètre du buzz, de 1 à 5, puis le nombre de mentions sur Reddit.","Ranked by buzz level, from 1 to 5, then by number of Reddit mentions.") }}</p>
+  {% if tete %}
+  <ol class="fil">
+    {% for x in tete[:10] %}
+    <li>
+      {{ nom(x, lien) }}
+      {{ thermo(x.thermo, t) }}
+      <p>{% set r = raisons(x) + contexte(x) %}{% if r %}{{ (r | join(t(" ; ","; "))) | capitalize_premier }}.{% else %}{{ t("Attention soutenue, sans accélération particulière.","Steady attention, no particular acceleration.") }}{% endif %}{% if x.vigilance != "calme" %} <strong class="vig {{ x.vigilance }}">{{ vig(x.vigilance) }}</strong>{% endif %}</p>
+      <span class="men"><b>{{ f.nombre(x.mentions) }}</b> {{ t("mentions Reddit","Reddit mentions") }}</span>
+      {{ etincelle(x.spark) }}
+      <span class="prix"><b>{{ f.prix(x.prix, x.t) }}</b> {{ var(x.chg1d, f) }}</span>
+    </li>
+    {% endfor %}
+  </ol>
+  {% else %}<p class="vide">{{ t("Aucun titre ne sort du lot aujourd'hui.","No stock stands out today.") }}</p>{% endif %}
+</section>
+
+<section class="bande">
+  <div class="cadre deux">
+    <div>
+      <h2>{{ t("Signaux précoces","Early signals") }}</h2>
+      <p>{{ t("L'attention monte sur au moins deux canaux discrets alors que Reddit dort encore. C'est un signal d'attention, pas une garantie de hausse.","Attention is rising on at least two quieter channels while Reddit is still asleep. It is an attention signal, not a promise of gains.") }}</p>
+      {% if precoces %}
+      <ul class="cartes">
+        {% for x in precoces[:6] %}
+        <li>{{ nom(x, lien) }}<p>{{ raisons(x) | join(t(" ; ","; ")) | capitalize_premier }}.</p>
+          <p class="note">{{ f.prix(x.prix, x.t) }}, {{ var(x.chg1m, f) }} {{ t("en un mois","in one month") }}{% if x.precoce_type == "à surveiller" %}. {{ t("Tendance de fond défavorable.","Underlying trend is unfavourable.") }}{% endif %}</p></li>
+        {% endfor %}
+      </ul>
+      {% else %}<p class="vide">{{ t("Aucun signal précoce dans ce relevé.","No early signals in this reading.") }}</p>{% endif %}
+    </div>
+    <div>
+      <h2>{{ t("Nouveaux sur le radar","New on the radar") }}</h2>
+      <p>{{ t("Des titres hors de notre liste qui font parler d'eux. Les petites capitalisations (moins de 500 M$ US) sont écartées pour éviter les manipulations.","Stocks outside our list that people are talking about. Small caps (under US$500M) are filtered out to avoid pump-and-dump schemes.") }}</p>
+      {% if decs %}
+      <ul class="cartes">
+        {% for x in decs %}
+        <li>{{ nom(x, lien) }} {{ thermo(x.thermo, t) }}<p>{% if raisons(x) %}{{ raisons(x) | join(t(" ; ","; ")) | capitalize_premier }}.{% elif x.mentions %}{{ f.nombre(x.mentions) }} {{ t("mentions sur Reddit.","mentions on Reddit.") }}{% elif x.rang_st %}{{ t("Rang " ~ x.rang_st ~ " des tendances StockTwits.","Number " ~ x.rang_st ~ " on StockTwits trending.") }}{% else %}{{ t("En tendance sur Yahoo Finance.","Trending on Yahoo Finance.") }}{% endif %}</p>
+          <p class="note">{{ f.prix(x.prix, x.t) }}, {{ var(x.chg1d, f) }} {{ t("à la dernière séance","last session") }}. {{ t("Capitalisation","Market cap") }} {{ f.grand(x.cap_musd) }}.</p></li>
+        {% endfor %}
+      </ul>
+      {% else %}<p class="vide">{{ t("Aucune découverte ne passe nos filtres dans ce relevé.","No discovery passes our filters in this reading.") }}</p>{% endif %}
+    </div>
+  </div>
+</section>
+
+<section class="cadre bloc deux">
+  <div>
+    <h2>{{ t("Où ça chauffe","Where it's heating up") }}</h2>
+    <p>{{ t("Buzz moyen par secteur, sur 5.","Average buzz by sector, out of 5.") }}</p>
+    <ul class="barres">
+      {% for s in secteurs %}<li><a href="{{ lien('secteurs', '#' ~ s.slug) }}">{{ industrie(s.ind) }}</a><span class="piste"><i style="width:{{ (s.moy * 20) | round(1) }}%"></i></span><b>{{ f.nombre(s.moy, 1) }}</b></li>{% endfor %}
+    </ul>
+  </div>
+  <div>
+    <h2>{{ t("Palmarès de Reddit","Reddit leaderboard") }}</h2>
+    <p>{{ t("Tous les titres et fonds, même hors de notre liste. Mentions sur 24 heures.","All stocks and funds, including ones we don't track. Mentions over 24 hours.") }}</p>
+    {% if radar.reddit_top %}
+    <table class="simple"><thead><tr><th>{{ t("Symbole","Ticker") }}</th><th class="n">{{ t("Mentions","Mentions") }}</th><th class="n">{{ t("La veille","Day before") }}</th></tr></thead><tbody>
+      {% for r in radar.reddit_top[:8] %}<tr><td><b>{{ r.ticker }}</b>{% if r.ticker in FONDS %} <span class="note">{{ t("fonds","fund") }}</span>{% endif %}</td><td class="n">{{ f.nombre(r.mentions) }}</td><td class="n">{{ f.nombre(r.mentions_24h) }}</td></tr>{% endfor %}
+    </tbody></table>
+    {% else %}<p class="vide">{{ t("Reddit n'a pas répondu pour ce relevé.","Reddit data was unavailable for this reading.") }}</p>{% endif %}
+  </div>
+</section>
+{% endblock %}

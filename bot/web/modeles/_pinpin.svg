@@ -1,0 +1,15 @@
+<g class="pinpin">
+  <path d="M170 150 228 182 220 196 160 170Z" fill="#3E5A47"/>
+  <path d="M104 200v18M132 200v18" stroke="#F2B33D" stroke-width="5"/>
+  <ellipse cx="128" cy="146" rx="72" ry="60" fill="#8A9A5B"/>
+  <ellipse cx="108" cy="156" rx="52" ry="48" fill="#E8907A"/>
+  <ellipse cx="150" cy="140" rx="40" ry="26" transform="rotate(18 150 140)" fill="#3E5A47"/>
+  <path d="M128 140Q152 128 178 134" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M132 154Q154 144 176 150" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round"/>
+  <circle cx="100" cy="86" r="44" fill="#5B7A99"/>
+  <ellipse cx="86" cy="100" rx="15" ry="11" fill="#E8907A"/>
+  <circle cx="90" cy="80" r="9" fill="#fff"/><circle cx="88" cy="80" r="5.5" fill="#0B2545"/><circle cx="86.5" cy="78" r="1.8" fill="#fff"/>
+  <path d="M52 90 72 80V98Z" fill="#F2B33D"/>
+  <path d="M58 58Q100 -38 142 58Z" fill="#1C4A80"/>
+  <rect x="54" y="52" width="92" height="16" rx="8" fill="#0E9F6E"/><circle cx="100" cy="12" r="11" fill="#0E9F6E"/>
+</g>

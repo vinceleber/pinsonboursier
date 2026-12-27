@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="{{ lang }}-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block titre %}{% endblock %} | Le Pinson Boursier</title>
+<meta name="description" content="{% block desc %}{% endblock %}">
+<link rel="canonical" href="{{ url }}/{{ chemin }}">
+<link rel="alternate" hreflang="{{ lang }}" href="{{ url }}/{{ chemin }}">
+<link rel="alternate" hreflang="{{ autre }}" href="{{ url }}/{{ chemin_autre }}">
+<link rel="alternate" type="application/rss+xml" title="Le Pinson Boursier" href="{{ rac }}{{ lang }}/{{ t('flux.xml','feed.xml') }}">
+<meta property="og:site_name" content="Le Pinson Boursier">
+<meta property="og:title" content="{{ self.titre() }}">
+<meta property="og:description" content="{{ self.desc() }}">
+<meta property="og:url" content="{{ url }}/{{ chemin }}">
+<meta property="og:image" content="{{ url }}/statique/partage.png">
+<meta property="og:locale" content="{{ t('fr_CA','en_CA') }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0B2545">
+<link rel="icon" href="{{ rac }}statique/pinpin.svg" type="image/svg+xml">
+<link rel="preload" href="{{ rac }}statique/polices/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ rac }}statique/site.css?v={{ version }}">
+</head>
+<body data-genere="{{ radar.genere }}">
+<a class="saut" href="#contenu">{{ t("Aller au contenu","Skip to content") }}</a>
+<header class="tete">
+  <div class="cadre">
+    <a class="marque" href="{{ lien('accueil') }}"><svg viewBox="40 0 192 224" width="38" height="44" aria-hidden="true">{% include "_pinpin.svg" %}</svg><span>Le Pinson Boursier</span></a>
+    <nav aria-label="{{ t('Principal','Main') }}">
+      {% for k, nom in [("accueil","Radar"),("titres",t("Titres","Stocks")),("secteurs",t("Secteurs","Sectors")),("marche",t("Marché","Market")),("methode",t("Méthode","Method"))] %}
+      <a href="{{ lien(k) }}"{% if onglet == k %} aria-current="page"{% endif %}>{{ nom }}</a>
+      {% endfor %}
+    </nav>
+    <a class="langue" href="{{ lien_autre }}" lang="{{ autre }}" hreflang="{{ autre }}">{{ t("English","Français") }}</a>
+  </div>
+</header>
+{% if radar.demo %}<p class="avis-demo">{{ t("Données de démonstration : les chiffres de ce site sont fictifs.","Demo data: the figures on this site are fictitious.") }}</p>{% endif %}
+<p class="avis-demo" id="perime" hidden>{{ t("Attention : ces données datent du " ~ f.date(radar.date) ~ ".","Note: this data is from " ~ f.date(radar.date) ~ ".") }}</p>
+<main id="contenu">
+{% block corps %}{% endblock %}
+</main>
+<footer class="pied">
+  <div class="cadre">
+    <div>
+      <p class="marque">Le Pinson Boursier</p>
+      <p>{{ t("Le radar du social investing pour les bourses canadienne et américaines.","The social investing radar for Canadian and U.S. markets.") }}</p>
+    </div>
+    <p>{{ t("Contenu éducatif, pas un conseil en placement. L'équipe peut détenir des titres mentionnés.","Educational content, not investment advice. The team may hold stocks mentioned here.") }}
+      <a href="{{ lien('avis') }}">{{ t("Lire l'avis complet","Read the full disclaimer") }}</a></p>
+    <ul>
+      {% if pdfs %}<li><a href="{{ rac }}rapports/{{ pdfs[0].name }}">{{ t("Rapport PDF du jour","Daily PDF report (in French)") }}</a></li>{% endif %}
+      <li><a href="{{ rac }}{{ lang }}/{{ t('flux.xml','feed.xml') }}">{{ t("Fil RSS","RSS feed") }}</a></li>
+      <li><a href="{{ lien('methode') }}">{{ t("Sources et méthode","Sources and method") }}</a></li>
+    </ul>
+  </div>
+</footer>
+<script src="{{ rac }}statique/site.js?v={{ version }}" defer></script>
+</body>
+</html>

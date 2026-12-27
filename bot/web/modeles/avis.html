@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block titre %}{{ t("Avis","Disclaimer") }}{% endblock %}
+{% block desc %}{{ t("Le Pinson Boursier publie du contenu éducatif et ne donne pas de conseils en placement.","Le Pinson Boursier publishes educational content and does not give investment advice.") }}{% endblock %}
+{% block corps %}
+<div class="cadre bloc texte">
+  <h1>{{ t("Pas un conseil, juste un gazouillis","Not advice, just a chirp") }}</h1>
+  <p class="intro">{{ t("Le Pinson Boursier décrit ce qui attire l'attention sur les réseaux sociaux. Il ne dit pas quoi acheter ni quoi vendre.","Le Pinson Boursier describes what is drawing attention on social media. It does not tell you what to buy or sell.") }}</p>
+  <h2>{{ t("Contenu éducatif","Educational content") }}</h2>
+  <p>{{ t("Les informations de ce site sont générales. Elles ne tiennent pas compte de votre situation, de vos objectifs ni de votre tolérance au risque. Avant d'investir, consultez un conseiller inscrit auprès de l'autorité de votre province ou de votre État.","The information on this site is general. It does not take into account your situation, goals or risk tolerance. Before investing, consult an adviser registered with your provincial or state regulator.") }}</p>
+  <h2>{{ t("Positions de l'équipe","Team holdings") }}</h2>
+  <p>{{ t("L'équipe peut détenir des titres mentionnés sur ce site.","The team may hold stocks mentioned on this site.") }}</p>
+  <h2>{{ t("Limites des données","Data limitations") }}</h2>
+  <p>{{ t("Les données viennent de tiers et peuvent être incomplètes, retardées ou erronées. Les cours affichés sont des clôtures. La popularité d'un titre ne dit rien de sa valeur, et l'attention peut être manipulée. Les rendements passés ne garantissent rien.","Data comes from third parties and may be incomplete, delayed or wrong. Prices shown are closing prices. A stock's popularity says nothing about its value, and attention can be manipulated. Past performance guarantees nothing.") }}</p>
+  <h2>{{ t("Vie privée","Privacy") }}</h2>
+  <p>{{ t("Ce site ne dépose aucun témoin (cookie), n'utilise aucun outil de suivi et ne demande aucun renseignement personnel. Notre hébergeur peut conserver des journaux techniques, dont les adresses IP.","This site sets no cookies, uses no tracking tools and asks for no personal information. Our hosting provider may keep technical logs, including IP addresses.") }}</p>
+</div>
+{% endblock %}

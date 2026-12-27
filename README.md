@@ -1,4 +1,53 @@
-# Rapport Social Investing — envoi quotidien
+# Le Pinson Boursier
+
+Site web bilingue du radar social investing. Un robot interroge les sources après chaque clôture, enregistre les données,
+construit des pages HTML ordinaires et les met en ligne. Il n'y a ni serveur, ni base de données, ni application à déployer.
+
+| Dossier | Rôle |
+|---|---|
+| `bot/main.py` | collecte, rapport PDF, données (`docs/data`), courriel |
+| `bot/pinson/` | sources sociales et règles du radar (les règles sont décrites en tête de `radar.py`) |
+| `bot/web/` | le site : modèles (`modeles/`), vocabulaire bilingue (`textes.py`), styles, police et images (`statique/`) |
+| `bot/horaire.py` | décide si une clôture reste à couvrir, malgré les retards de GitHub |
+| `.github/workflows/pinson_quotidien.yml` | l'automatisation |
+
+## Mettre le site en ligne (une seule fois)
+
+1. **Settings → Pages → Build and deployment → Source : « GitHub Actions ».**
+2. Onglet **Actions → « Le Pinson Boursier — mise à jour quotidienne » → Run workflow.**
+3. L'adresse s'affiche à la fin de l'exécution : `https://vinceleber.github.io/pinsonboursier/`.
+
+**Votre propre nom de domaine** : achetez-le chez un registraire, inscrivez-le dans Settings → Pages → Custom domain, puis créez
+chez le registraire l'enregistrement DNS que GitHub indique. Relancez le workflow : les adresses du site se corrigent d'elles-mêmes.
+
+**Un autre hébergeur** : `python bot/web/build.py --out _site` produit un dossier que n'importe quel hébergement web peut servir
+(variable `SITE_URL` pour l'adresse publique).
+
+## Mise à jour automatique
+
+Quatre déclenchements sont prévus par jour de bourse, parce que GitHub les lance souvent avec plusieurs heures de retard.
+Le premier qui arrive après la clôture fait le travail; les autres constatent que c'est fait et s'arrêtent.
+Modifier `watchlist.json`, `pinson.json` ou `bot/` relance aussi le tout.
+
+Clés facultatives (Settings → Secrets and variables → Actions) : `SEC_USER_AGENT`, `YOUTUBE_API_KEY`, `FINNHUB_API_KEY`, `ALPHAVANTAGE_API_KEY`.
+La page « Méthode » du site indique quelles sources ont répondu au dernier passage.
+
+## Essais
+
+```bash
+pip install -r bot/requirements.txt
+OUTPUT_DIR=/tmp/demo python bot/main.py --demo --no-email                       # données fictives, sans réseau
+python bot/web/build.py --src /tmp/demo/site_demo --out /tmp/demo/_site --local # le site, à ouvrir depuis le disque
+python bot/tests/test_site.py /tmp/demo/_site                                   # horaire, liens, parité des langues
+```
+
+L'ancienne interface (`docs/index.html`) reste dans le dépôt pour ses outils (comparaison, gestion des titres), mais elle n'est pas publiée.
+
+---
+
+# Le rapport PDF quotidien et l'ancienne plate-forme
+
+> Notes d'octobre 2026, conservées pour référence. L'horaire et la mise en ligne décrits plus bas sont remplacés par les sections ci-dessus.
 
 Chaque jour de semaine à 17 h (heure de Toronto / Québec, après la fermeture des bourses), GitHub Actions :
 1. récupère Fear & Greed (actions et crypto), prix crypto, cours, VIX et mentions Reddit;

@@ -1,0 +1,3 @@
+{% macro thermo(n, t) %}<span class="thermo" role="img" aria-label="{{ t('Buzz','Buzz') }} {{ n }} {{ t('sur 5','out of 5') }}">{% for i in range(1,6) %}<i{% if i <= n %} class="on"{% endif %}></i>{% endfor %}</span>{% endmacro %}
+{% macro var(v, f) %}<span class="{{ 'haut' if v and v > 0 else 'bas' if v and v < 0 else '' }}">{{ f.pct(v) }}</span>{% endmacro %}
+{% macro nom(x, lien) %}{% if x.page %}<a class="titre" href="{{ lien('titres', '', x.page) }}"><b>{{ x.t }}</b> <span>{{ x.nom }}</span></a>{% else %}<span class="titre"><b>{{ x.t }}</b> <span>{{ x.nom }}</span></span>{% endif %}{% endmacro %}

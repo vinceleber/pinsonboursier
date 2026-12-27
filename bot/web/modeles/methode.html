@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block titre %}{{ t("Sources et méthode","Sources and method") }}{% endblock %}
+{% block desc %}{{ t("Comment Le Pinson Boursier mesure l'attention sur les réseaux sociaux : sources, thermomètre du buzz, signaux précoces et vigilance.","How Le Pinson Boursier measures social media attention: sources, buzz level, early signals and alerts.") }}{% endblock %}
+{% block corps %}
+<div class="cadre bloc texte">
+  <h1>{{ t("Comment le radar écoute","How the radar listens") }}</h1>
+  <p class="intro">{{ t("Après chaque clôture, un robot interroge les sources ci-dessous, calcule les mêmes règles pour tous les titres et republie le site. Aucun chiffre n'est saisi à la main, et une source muette est signalée plutôt que remplacée.","After each market close, a robot queries the sources below, applies the same rules to every stock and republishes the site. No figure is typed in by hand, and a silent source is flagged rather than filled in.") }}</p>
+
+  <h2>{{ t("Le thermomètre du buzz","The buzz level") }}</h2>
+  <p>{{ t("Chaque titre part de 1 et gagne des points jusqu'à un maximum de 5.","Every stock starts at 1 and gains points up to a maximum of 5.") }}</p>
+  <table class="simple"><thead><tr><th>{{ t("Ce qu'on observe","What we see") }}</th><th class="n">Points</th></tr></thead><tbody>
+    <tr><td>{{ t("Mentions Reddit en 24 heures : 25, 100 ou 300 et plus","Reddit mentions in 24 hours: 25, 100 or 300 and up") }}</td><td class="n">1, 2, 3</td></tr>
+    <tr><td>{{ t("Dans les tendances StockTwits, ou dans les 5 premiers","Trending on StockTwits, or in its top 5") }}</td><td class="n">1, 2</td></tr>
+    <tr><td>{{ t("Lectures Wikipédia en hausse de 50 % ou de 150 % en une semaine","Wikipedia views up 50% or 150% in a week") }}</td><td class="n">1, 2</td></tr>
+    <tr><td>{{ t("Parmi les titres les plus consultés sur Yahoo Finance","Among the most viewed on Yahoo Finance") }}</td><td class="n">1</td></tr>
+    <tr><td>{{ t("15 articles de presse ou plus en 24 heures","15 or more news articles in 24 hours") }}</td><td class="n">1</td></tr>
+    <tr><td>{{ t("50 messages Bluesky ou plus en 24 heures","50 or more Bluesky posts in 24 hours") }}</td><td class="n">1</td></tr>
+    <tr><td>{{ t("Vidéo YouTube de la semaine à 500 000 vues ou plus","YouTube video of the week with 500,000 views or more") }}</td><td class="n">1</td></tr>
+  </tbody></table>
+
+  <h2>{{ t("Le signal précoce","The early signal") }}</h2>
+  <p>{{ t("Un titre devient un signal précoce quand au moins deux canaux discrets accélèrent (Wikipédia, StockTwits, nouvelles, Bluesky, Hacker News, dirigeants qui achètent) alors qu'il reste sous 50 mentions sur Reddit et que son buzz ne dépasse pas 3.","A stock becomes an early signal when at least two quieter channels pick up (Wikipedia, StockTwits, news, Bluesky, Hacker News, insider buying) while it stays under 50 Reddit mentions and its buzz is 3 or less.") }}</p>
+  <p>{{ t("Les accélérations se comparent à l'historique du radar : elles deviennent plus fiables après quelques semaines de relevés.","Accelerations are measured against the radar's own history, so they become more reliable after a few weeks of readings.") }}</p>
+
+  <h2>{{ t("La vigilance","The alerts") }}</h2>
+  <p>{{ t("Un buzz élevé combiné à un RSI en surchauffe, ou 300 mentions Reddit et plus, déclenche une vigilance jaune, orange ou rouge. Quand tout le monde vole vers le même nid, gare à la grêle.","High buzz combined with an overbought RSI, or 300 or more Reddit mentions, triggers a yellow, orange or red alert. When everyone flies to the same nest, watch for hail.") }}</p>
+
+  <h2>{{ t("Les sources, au dernier relevé","The sources, as of the last reading") }}</h2>
+  <table class="simple sources"><thead><tr><th>Source</th><th>{{ t("Ce qu'elle mesure","What it measures") }}</th><th>{{ t("État","Status") }}</th></tr></thead><tbody>
+  {% for s in radar.sources if s.n in SOURCES %}{% set d = SOURCES[s.n] %}
+    <tr><th scope="row">{{ d.nom[0 if lang == "fr" else 1] }}</th><td>{{ d.mesure[0 if lang == "fr" else 1] }}</td><td><span class="etat {{ 'ok' if s.ok else 'non' }}">{% if s.ok %}{{ t("A répondu","Responded") }}{% elif d.cle and (s.note or s.n in ["SEC EDGAR","YouTube"]) %}{{ t("Pas encore branchée","Not connected yet") }}{% else %}{{ t("Muette","No response") }}{% endif %}</span></td></tr>
+  {% endfor %}
+  </tbody></table>
+  <p class="note">{{ t("X, TikTok et Facebook n'offrent pas d'accès gratuit exploitable ; ils ne sont pas couverts.","X, TikTok and Facebook offer no usable free access; they are not covered.") }}</p>
+</div>
+{% endblock %}

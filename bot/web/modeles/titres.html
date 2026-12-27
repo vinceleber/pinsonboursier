@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% from "_macros.html" import thermo, var %}
+{% block titre %}{{ t("Tous les titres suivis","All tracked stocks") }}{% endblock %}
+{% block desc %}{{ t("Buzz, mentions Reddit, variation et indicateurs techniques des " ~ titres|length ~ " titres suivis par Le Pinson Boursier.","Buzz, Reddit mentions, price change and technical indicators for the " ~ titres|length ~ " stocks tracked by Le Pinson Boursier.") }}{% endblock %}
+{% block corps %}
+<section class="cadre bloc">
+  <h1>{{ t("Les " ~ titres|length ~ " titres suivis","The " ~ titres|length ~ " stocks we track") }}</h1>
+  <div class="filtres">
+    <label>{{ t("Chercher","Search") }}<input id="q" type="search" autocomplete="off" placeholder="{{ t('Nom ou symbole','Name or ticker') }}"></label>
+    <label>{{ t("Secteur","Sector") }}<select id="s"><option value="">{{ t("Tous","All") }}</option>{% for s in secteurs | sort(attribute="ind") %}<option value="{{ s.slug }}">{{ industrie(s.ind) }}</option>{% endfor %}</select></label>
+  </div>
+  <div class="defile">
+  <table class="triable" id="liste">
+    <thead><tr><th data-tri="txt">{{ t("Titre","Stock") }}</th><th data-tri="num" aria-sort="descending">Buzz</th><th class="n" data-tri="num">{{ t("Mentions","Mentions") }}</th><th class="n" data-tri="num">{{ t("Cours","Price") }}</th><th class="n" data-tri="num">{{ t("Séance","Day") }}</th><th class="n" data-tri="num">{{ t("1 mois","1 month") }}</th><th class="n" data-tri="num">{{ t("RSI","RSI") }}</th><th data-tri="txt">{{ t("Technique","Technical") }}</th><th>{{ t("60 séances","60 sessions") }}</th></tr></thead>
+    <tbody>
+    {% for x in titres %}
+    <tr data-s="{{ x.ind | slug }}" data-q="{{ (x.t ~ ' ' ~ x.nom) | lower }}">
+      <th scope="row"><a href="{{ lien('titres', '', x.page) }}"><b>{{ x.t }}</b> {{ x.nom }}</a>{% if x.precoce %} <span class="etiq">{{ t("précoce","early") }}</span>{% endif %}</th>
+      <td data-v="{{ x.thermo }}">{{ thermo(x.thermo, t) }}</td><td class="n" data-v="{{ x.mentions if x.mentions is not none else '' }}">{{ f.nombre(x.mentions) if x.mentions is not none else "–" }}</td>
+      <td class="n" data-v="{{ x.prix }}">{{ f.prix(x.prix, x.t) }}</td><td class="n" data-v="{{ x.chg1d }}">{{ var(x.chg1d, f) }}</td><td class="n" data-v="{{ x.chg1m }}">{{ var(x.chg1m, f) }}</td>
+      <td class="n" data-v="{{ x.rsi }}">{{ f.nombre(x.rsi) }}</td><td>{{ signal(x.signal_tech) }}</td><td>{{ etincelle(x.spark) }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+  <p id="rien" class="vide" hidden>{{ t("Aucun titre ne correspond. Essayez un autre nom ou un autre secteur.","No match. Try another name or sector.") }}</p>
+  <p class="note">{{ t("Un tiret signifie que le titre n'apparaît pas parmi les plus mentionnés sur Reddit. La colonne Technique résume le RSI, le MACD et les moyennes mobiles ; ce n'est pas une recommandation.","A dash means the stock is not among the most mentioned on Reddit. The Technical column sums up RSI, MACD and moving averages; it is not a recommendation.") }}</p>
+</section>
+{% endblock %}

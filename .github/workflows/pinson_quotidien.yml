@@ -97,7 +97,7 @@ jobs:
         env:
           SITE_URL: ${{ steps.pages.outputs.base_url }}
         run: |
-          python bot/site/build.py --out _site
+          python bot/web/build.py --out _site
           echo "pret=true" >> "$GITHUB_OUTPUT"
 
       - uses: actions/upload-pages-artifact@v3
