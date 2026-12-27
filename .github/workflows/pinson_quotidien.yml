@@ -22,6 +22,7 @@ permissions:
   contents: write   # enregistre les données du jour (docs/data, docs/rapports, pinson)
   pages: write      # met le site en ligne (GitHub Pages)
   id-token: write
+  issues: write     # ouvre l'issue d'approbation des brouillons X
 
 concurrency:
   group: pinson-quotidien-${{ github.ref_name }}
@@ -75,6 +76,17 @@ jobs:
           if [ "$SEND" = "true" ]; then python bot/main.py; else python bot/main.py --no-email; fi
 
       # Les étapes suivantes roulent même si le courriel a échoué : le site n'en dépend pas.
+      # Pas de brouillons après une simple modification du code (push), ni si la collecte n'a pas mis le radar à jour.
+      - name: Pinpin rédige les brouillons du jour
+        id: brouillons
+        if: ${{ !cancelled() && steps.gate.outputs.run == 'true' && github.event_name != 'push' }}
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}   # facultatif : sans clé, des gabarits rédigent
+        run: |
+          if git diff --quiet -- docs/data/radar.json; then echo "Radar inchangé : aucun brouillon."; exit 0; fi
+          python bot/pinson_main.py quotidien
+
       - name: Enregistrer les données du jour
         if: ${{ !cancelled() && steps.gate.outputs.run == 'true' }}
         run: |
@@ -85,6 +97,14 @@ jobs:
           git commit -qm "Données du $(TZ=America/Toronto date +%F)"
           git pull -q --rebase origin "${GITHUB_REF_NAME}"
           git push -q
+
+      - name: Ouvrir l'issue d'approbation
+        if: ${{ !cancelled() && steps.brouillons.outputs.dossier != '' }}
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DOSSIER: ${{ steps.brouillons.outputs.dossier }}
+        run: python bot/pinson_main.py issue "$DOSSIER"
 
       - name: Lire l'adresse du site
         id: pages

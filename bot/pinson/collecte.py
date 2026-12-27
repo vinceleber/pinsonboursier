@@ -50,6 +50,7 @@ def run_collecte(data: Dict[str, Any], content: Dict[str, Any], site_dir: Path) 
         close = d.get("_close")
         if close is not None:
             x["spark"] = [round(float(v), 2) for v in close.iloc[-60:]]
+            x["spark_dates"] = [d.strftime("%Y-%m-%d") for d in close.index[-60:]]
         pub["decouvertes"].append(x)
     pub["genere"] = data["generated_at"].isoformat(timespec="minutes")
     pub["reddit_top"] = (ape.get("stocks") or [])[:15]

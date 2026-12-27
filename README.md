@@ -32,12 +32,31 @@ Modifier `watchlist.json`, `pinson.json` ou `bot/` relance aussi le tout.
 Clés facultatives (Settings → Secrets and variables → Actions) : `SEC_USER_AGENT`, `YOUTUBE_API_KEY`, `FINNHUB_API_KEY`, `ALPHAVANTAGE_API_KEY`.
 La page « Méthode » du site indique quelles sources ont répondu au dernier passage.
 
+## Agent de contenu : Pinpin rédige, vous approuvez
+
+Après chaque clôture, l'agent (`bot/pinson_main.py`) lit le radar du site et prépare 3 brouillons X avec images; le dimanche, le fil
+« Radar de la semaine ». Il ouvre une **issue GitHub** avec les textes. Répondez-y par un commentaire (seul le propriétaire du dépôt est écouté) :
+
+- `/publier tout` ou `/publier 1 3`
+- `/modifier 2`, puis le texte corrigé à la ligne suivante
+- `/annuler`
+
+| Secret (Settings → Secrets and variables → Actions) | Rôle | Sans lui |
+|---|---|---|
+| `ANTHROPIC_API_KEY` | rédaction par Claude, dans la voix de `bot/pinson/persona.md` | des gabarits rédigent |
+| `X_API_KEY`, `X_API_SECRET`, `X_ACCESS_TOKEN`, `X_ACCESS_SECRET` | publication sur X (application « Read and write »; fixez une limite de dépenses) | vous copiez le texte et l'image à la main |
+
+Garde-fous : chiffres absents des données refusés, appels à acheter ou à vendre bloqués, divulgation ajoutée pour les titres inscrits
+dans `positions` (`pinson.json`). Le dépôt étant public, **les brouillons et les issues sont visibles de tous**.
+Fichiers : `writer.py` (sujets, textes, garde-fous), `visuals.py` (images), `xclient.py` (X), `github.py` (issues).
+
 ## Essais
 
 ```bash
 pip install -r bot/requirements.txt
 OUTPUT_DIR=/tmp/demo python bot/main.py --demo --no-email                       # données fictives, sans réseau
 python bot/web/build.py --src /tmp/demo/site_demo --out /tmp/demo/_site --local # le site, à ouvrir depuis le disque
+python bot/tests/test_pinson.py                                                 # agent de contenu
 python bot/tests/test_site.py /tmp/demo/_site                                   # horaire, liens, parité des langues
 ```
 
