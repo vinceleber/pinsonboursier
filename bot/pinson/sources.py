@@ -114,6 +114,8 @@ def nasdaq_earnings(days: int = 7) -> Dict[str, Any]:
             ok += 1
         except Exception as e:                                   # noqa: BLE001
             print(f"[WARN] Nasdaq calendrier {day} : {e}")
+            if not ok and i >= 1:                                # deux jours sans réponse : le site bloque le serveur
+                break
         time.sleep(0.6)
     return {"available": ok > 0, "by_symbol": out}
 
@@ -152,9 +154,9 @@ def google_news(focus: List[Dict[str, str]]) -> Dict[str, Any]:
 
 def gdelt(focus: List[Dict[str, str]], max_n: int = 20) -> Dict[str, Any]:
     """Articles par jour (21 jours). ratio = moyenne des 3 derniers jours ÷ moyenne des 18 jours précédents."""
-    res, ok, echecs = {}, 0, 0
+    res, ok, echecs, debut = {}, 0, 0, time.time()
     for f in focus[:max_n]:
-        if echecs >= 3 and not ok:                               # service saturé (429) : on n'insiste pas
+        if (echecs >= 3 and not ok) or time.time() - debut > 240:  # service saturé ou trop lent : on n'insiste pas
             break
         try:
             j = _get("https://api.gdeltproject.org/api/v2/doc/doc", timeout=30, params={

@@ -60,6 +60,7 @@ jobs:
         if: steps.gate.outputs.run == 'true'
         env:
           PYTHONWARNINGS: ignore
+          PYTHONUNBUFFERED: "1"
           GMAIL_FROM: ${{ secrets.GMAIL_FROM }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
           TO_EMAILS: ${{ secrets.TO_EMAILS }}
