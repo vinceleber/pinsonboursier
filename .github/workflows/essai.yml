@@ -1,0 +1,13 @@
+name: Essai des sources
+on:
+  push:
+    branches: [essai-sources]
+permissions:
+  contents: read
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 essai.py
