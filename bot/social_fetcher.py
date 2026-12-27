@@ -19,6 +19,8 @@ from typing import Any, Dict, List
 import requests
 
 UA = "social-investing-report/1.0 (rapport personnel; contact: voir dépôt GitHub)"
+BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+              "Chrome/128.0 Safari/537.36")
 
 
 def _num(x, default=0):
@@ -28,8 +30,8 @@ def _num(x, default=0):
         return default
 
 
-def _get_json(url: str, timeout: int = 15):
-    r = requests.get(url, headers={"User-Agent": UA, "Accept": "application/json"}, timeout=timeout)
+def _get_json(url: str, timeout: int = 15, ua: str = UA):
+    r = requests.get(url, headers={"User-Agent": ua, "Accept": "application/json"}, timeout=timeout)
     r.raise_for_status()
     return r.json()
 
@@ -70,7 +72,8 @@ def fetch_apewisdom(pages: int = 2) -> Dict[str, Any]:
 # ── StockTwits (symboles en tendance) ────────────────────────────────────────
 def fetch_stocktwits() -> Dict[str, Any]:
     try:
-        data = _get_json("https://api.stocktwits.com/api/2/trending/symbols.json")
+        # StockTwits répond 403 à l'agent du rapport; il accepte l'en-tête déjà utilisé par pinson/sources.py
+        data = _get_json("https://api.stocktwits.com/api/2/trending/symbols.json", ua=BROWSER_UA)
         rows = []
         for it in data.get("symbols", []):
             rows.append({"rank": _num(it.get("rank")), "symbol": str(it.get("symbol", "")).upper(),

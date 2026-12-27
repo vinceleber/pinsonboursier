@@ -1,0 +1,21 @@
+{
+  "_aide": "Réglages de l'agent Le Pinson Boursier (compte X). Modifiable directement dans GitHub. positions = symboles que l'équipe détient : une divulgation est ajoutée automatiquement à toute publication qui les mentionne.",
+  "poignee": "@PinsonBoursier",
+  "x_premium": false,
+  "signature": "Pas un conseil, juste un gazouillis.",
+  "bio_divulgation": "Contenu éducatif. L'équipe peut détenir des titres mentionnés.",
+  "positions": [],
+  "exclure": [],
+  "publications_par_jour": 3,
+  "sources_supplementaires": true,
+  "titres_examines": 25,
+  "modele": "claude-sonnet-5-5",
+  "decouverte": {
+    "actif": true,
+    "max_candidats": 12,
+    "max_retenus": 6,
+    "capitalisation_min_musd": 500,
+    "prix_min": 3,
+    "exclure_fonds": ["SPY", "QQQ", "IWM", "DIA", "VOO", "VTI", "TQQQ", "SQQQ", "SOXL", "SOXS", "UVXY", "VXX", "ARKK", "GLD", "SLV", "TLT", "XLF", "XLE", "XLK", "SMH", "HYG", "USO", "IBIT", "BITO"]
+  }
+}

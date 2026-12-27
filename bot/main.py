@@ -54,6 +54,13 @@ def main() -> int:
             build_site(data, content, site_dir, static_src=HERE.parent / "docs" if demo else None, pdf_path=pdf if pdf_ok else None)
         except Exception as e:                                   # noqa: BLE001
             print(f"[WARN] Plate-forme web non mise à jour : {e}")
+        else:
+            print("[3b] Radar social du site public ...")
+            try:
+                from pinson.collecte import run_collecte
+                run_collecte(data, content, site_dir)
+            except Exception as e:                               # noqa: BLE001
+                print(f"[WARN] Radar social non mis à jour : {e}")
     if not pdf_ok:
         return 1
 

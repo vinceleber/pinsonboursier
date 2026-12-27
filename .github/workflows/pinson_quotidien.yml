@@ -1,0 +1,117 @@
+name: Le Pinson Boursier — mise à jour quotidienne
+
+on:
+  schedule:
+    # GitHub lance souvent ces tâches avec plusieurs heures de retard. bot/horaire.py vérifie donc si la dernière
+    # clôture est déjà couverte : la première exécution qui arrive fait le travail, les suivantes ne font rien.
+    - cron: "52 20 * * 1-5"
+    - cron: "52 21 * * 1-5"
+    - cron: "23 1 * * 2-6"
+    - cron: "23 9 * * 2-6"
+  push:
+    branches: [main, site-bilingue]
+    paths: ["bot/**", "watchlist.json", "pinson.json", ".github/workflows/pinson_quotidien.yml"]
+  workflow_dispatch:
+    inputs:
+      send_email:
+        description: "Envoyer aussi le rapport PDF par courriel"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write   # enregistre les données du jour (docs/data, docs/rapports, pinson)
+  pages: write      # met le site en ligne (GitHub Pages)
+  id-token: write
+
+concurrency:
+  group: pinson-quotidien-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  donnees:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    outputs:
+      site: ${{ steps.site.outputs.pret }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Y a-t-il une clôture à couvrir ?
+        id: gate
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = "schedule" ]; then R=$(python3 bot/horaire.py); else R="run=true"; fi
+          echo "$EVENT → $R"
+          echo "$R" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.run == 'true'
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: bot/requirements.txt
+
+      - name: Installer les dépendances
+        if: steps.gate.outputs.run == 'true'
+        run: pip install -q -r bot/requirements.txt
+
+      - name: Interroger les sources et préparer le rapport
+        if: steps.gate.outputs.run == 'true'
+        env:
+          PYTHONWARNINGS: ignore
+          GMAIL_FROM: ${{ secrets.GMAIL_FROM }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          TO_EMAILS: ${{ secrets.TO_EMAILS }}
+          # Facultatifs : une source sans clé est simplement ignorée
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+          ALPHAVANTAGE_API_KEY: ${{ secrets.ALPHAVANTAGE_API_KEY }}
+          OUTPUT_DIR: ${{ runner.temp }}/reports
+          SEND: ${{ github.event_name == 'schedule' || inputs.send_email == true }}
+        run: |
+          if [ "$SEND" = "true" ]; then python bot/main.py; else python bot/main.py --no-email; fi
+
+      # Les étapes suivantes roulent même si le courriel a échoué : le site n'en dépend pas.
+      - name: Enregistrer les données du jour
+        if: ${{ !cancelled() && steps.gate.outputs.run == 'true' }}
+        run: |
+          git config user.name "rapport-bot"
+          git config user.email "rapport-bot@users.noreply.github.com"
+          for d in docs/data docs/rapports pinson; do if [ -e "$d" ]; then git add "$d"; fi; done
+          if git diff --cached --quiet; then echo "Aucun changement de données."; exit 0; fi
+          git commit -qm "Données du $(TZ=America/Toronto date +%F)"
+          git pull -q --rebase origin "${GITHUB_REF_NAME}"
+          git push -q
+
+      - name: Lire l'adresse du site
+        id: pages
+        if: ${{ !cancelled() && steps.gate.outputs.run == 'true' && github.ref_name == 'main' }}
+        continue-on-error: true
+        uses: actions/configure-pages@v5
+
+      - name: Construire les pages
+        id: site
+        if: ${{ !cancelled() && steps.gate.outputs.run == 'true' }}
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+        run: |
+          python bot/site/build.py --out _site
+          echo "pret=true" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/upload-pages-artifact@v3
+        if: ${{ !cancelled() && steps.site.outputs.pret == 'true' }}
+        with:
+          path: _site
+
+  mise-en-ligne:
+    needs: donnees
+    if: ${{ !cancelled() && needs.donnees.outputs.site == 'true' && github.ref_name == 'main' }}
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - id: deploiement
+        uses: actions/deploy-pages@v4
