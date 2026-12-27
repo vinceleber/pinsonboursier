@@ -47,9 +47,9 @@
    "valorisation": "Sous-évalué",
    "canaux": {
     "reddit": {
-     "mentions": 41,
-     "il_y_a_24h": 18,
-     "ratio_24h": 2.28,
+     "mentions": 42,
+     "il_y_a_24h": 19,
+     "ratio_24h": 2.21,
      "ratio_historique": null,
      "rang": 1
     },
@@ -58,7 +58,7 @@
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
+     "chg7_pct": -33.4,
      "ratio_8sem": 0.11,
      "z": -0.5,
      "moy7": 4024
@@ -75,9 +75,10 @@
     "ext": {
      "gnews_n24": 7,
      "gnews_n7": 100,
+     "gdelt_ratio": 1.4,
      "hn_n7": 60,
      "bsky_n24": 30,
-     "stw_pct_haussier": 89,
+     "stw_pct_haussier": 88,
      "short_pct": 35,
      "short_moy_pct": 33,
      "yahoo_tendance": true
@@ -85,7 +86,7 @@
    },
    "contexte": [
     "tendance Yahoo Finance (US)",
-    "89 % de messages haussiers sur StockTwits (euphorie)"
+    "88 % de messages haussiers sur StockTwits (euphorie)"
    ],
    "thermo": 3,
    "accel": [
@@ -98,7 +99,76 @@
    "vigilance_fr": "Vigilance jaune",
    "note": 1.5,
    "raisons": [
-    "mentions Reddit ×2,28"
+    "mentions Reddit ×2,21"
+   ]
+  },
+  {
+   "t": "ADBE",
+   "nom": "Adobe",
+   "ind": "Logiciels et infonuagique",
+   "src": "univers",
+   "prix": 209.3,
+   "chg1d": 2.07,
+   "chg1m": -9.82,
+   "chg3m": -11.11,
+   "rsi": 43.9,
+   "tendance": "Death Cross",
+   "signal_tech": "PRUDENCE",
+   "confluence": {
+    "achat": 2,
+    "vente": 2,
+    "verdict": "NEUTRE"
+   },
+   "valorisation": "Sous-évalué",
+   "canaux": {
+    "reddit": {
+     "mentions": null,
+     "il_y_a_24h": null,
+     "ratio_24h": null,
+     "ratio_historique": null,
+     "rang": null
+    },
+    "stocktwits": {
+     "rang": null,
+     "nouveau": false
+    },
+    "wikipedia": {
+     "chg7_pct": 116.3,
+     "ratio_8sem": 1.64,
+     "z": 3.33,
+     "moy7": 1249
+    },
+    "youtube": {
+     "vues": null,
+     "ratio": null,
+     "titre": null
+    },
+    "inities": {
+     "achats": null,
+     "ventes": null
+    },
+    "ext": {
+     "gnews_n24": 3,
+     "gnews_n7": 100,
+     "gdelt_ratio": 1.84,
+     "hn_n7": 2,
+     "short_pct": 25,
+     "short_moy_pct": 39
+    }
+   },
+   "contexte": [],
+   "thermo": 2,
+   "accel": [
+    "wikipedia"
+   ],
+   "precoce": false,
+   "precoce_type": null,
+   "chaud": false,
+   "vigilance": "calme",
+   "vigilance_fr": "Calme",
+   "note": 1.0,
+   "raisons": [
+    "pages Wikipédia ×1,64 vs 8 semaines"
    ]
   },
   {
@@ -121,18 +191,18 @@
    "valorisation": "Surévalué",
    "canaux": {
     "reddit": {
-     "mentions": 7,
+     "mentions": 6,
      "il_y_a_24h": 13,
-     "ratio_24h": 0.54,
+     "ratio_24h": 0.46,
      "ratio_historique": null,
-     "rang": 13
+     "rang": 15
     },
     "stocktwits": {
      "rang": null,
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
+     "chg7_pct": -17.8,
      "ratio_8sem": 0.27,
      "z": -0.58,
      "moy7": 983
@@ -190,17 +260,17 @@
      "il_y_a_24h": 5,
      "ratio_24h": 1.4,
      "ratio_historique": null,
-     "rang": 14
+     "rang": 13
     },
     "stocktwits": {
      "rang": null,
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "chg7_pct": -29.1,
+     "ratio_8sem": 0.81,
+     "z": -0.59,
+     "moy7": 1030
     },
     "youtube": {
      "vues": null,
@@ -215,7 +285,7 @@
      "gnews_n24": 7,
      "gnews_n7": 100,
      "hn_n7": 1,
-     "stw_pct_haussier": 88,
+     "stw_pct_haussier": 94,
      "short_pct": 39,
      "short_moy_pct": 36,
      "yahoo_tendance": true
@@ -223,7 +293,7 @@
    },
    "contexte": [
     "tendance Yahoo Finance (US)",
-    "88 % de messages haussiers sur StockTwits (euphorie)"
+    "94 % de messages haussiers sur StockTwits (euphorie)"
    ],
    "thermo": 2,
    "accel": [],
@@ -266,10 +336,10 @@
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "chg7_pct": -14.2,
+     "ratio_8sem": 0.75,
+     "z": -0.63,
+     "moy7": 462
     },
     "youtube": {
      "vues": null,
@@ -333,10 +403,10 @@
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "chg7_pct": -7.7,
+     "ratio_8sem": 0.75,
+     "z": -1.28,
+     "moy7": 424
     },
     "youtube": {
      "vues": null,
@@ -371,23 +441,23 @@
    "raisons": []
   },
   {
-   "t": "ADBE",
-   "nom": "Adobe",
+   "t": "SNOW",
+   "nom": "Snowflake",
    "ind": "Logiciels et infonuagique",
    "src": "univers",
-   "prix": 209.3,
-   "chg1d": 2.07,
-   "chg1m": -9.82,
-   "chg3m": -11.11,
-   "rsi": 43.9,
-   "tendance": "Death Cross",
-   "signal_tech": "PRUDENCE",
+   "prix": 298.45,
+   "chg1d": 1.88,
+   "chg1m": 10.09,
+   "chg3m": -11.16,
+   "rsi": 54.7,
+   "tendance": "Golden Cross",
+   "signal_tech": "ACHAT",
    "confluence": {
     "achat": 2,
     "vente": 2,
     "verdict": "NEUTRE"
    },
-   "valorisation": "Sous-évalué",
+   "valorisation": "Surévalué",
    "canaux": {
     "reddit": {
      "mentions": null,
@@ -401,10 +471,10 @@
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": 1.64,
-     "z": 3.33,
-     "moy7": 1249
+     "chg7_pct": -27.4,
+     "ratio_8sem": 0.59,
+     "z": -1.12,
+     "moy7": 282
     },
     "youtube": {
      "vues": null,
@@ -416,27 +486,27 @@
      "ventes": null
     },
     "ext": {
-     "gnews_n24": 3,
+     "gnews_n24": 2,
      "gnews_n7": 100,
-     "hn_n7": 2,
-     "short_pct": 25,
-     "short_moy_pct": 39
+     "gdelt_ratio": 1.57,
+     "hn_n7": 3,
+     "short_pct": 54,
+     "short_moy_pct": 44,
+     "yahoo_tendance": true
     }
    },
-   "contexte": [],
-   "thermo": 1,
-   "accel": [
-    "wikipedia"
+   "contexte": [
+    "tendance Yahoo Finance (US)"
    ],
+   "thermo": 2,
+   "accel": [],
    "precoce": false,
    "precoce_type": null,
    "chaud": false,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": 1.0,
-   "raisons": [
-    "pages Wikipédia ×1,64 vs 8 semaines"
-   ]
+   "note": -0.5,
+   "raisons": []
   },
   {
    "t": "AEO",
@@ -469,10 +539,10 @@
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "chg7_pct": -6.3,
+     "ratio_8sem": 0.85,
+     "z": -0.58,
+     "moy7": 267
     },
     "youtube": {
      "vues": null,
@@ -483,12 +553,7 @@
      "achats": null,
      "ventes": null
     },
-    "ext": {
-     "gnews_n24": 3,
-     "gnews_n7": 42,
-     "short_pct": 36,
-     "short_moy_pct": 51
-    }
+    "ext": {}
    },
    "contexte": [],
    "thermo": 1,
@@ -532,10 +597,10 @@
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "chg7_pct": -9.4,
+     "ratio_8sem": 0.74,
+     "z": -1.03,
+     "moy7": 216
     },
     "youtube": {
      "vues": null,
@@ -589,14 +654,14 @@
      "il_y_a_24h": 2,
      "ratio_24h": 0.5,
      "ratio_historique": null,
-     "rang": 59
+     "rang": 58
     },
     "stocktwits": {
      "rang": null,
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
+     "chg7_pct": -20.6,
      "ratio_8sem": 0.66,
      "z": -1.85,
      "moy7": 3849
@@ -614,7 +679,7 @@
      "gnews_n24": 1,
      "gnews_n7": 100,
      "hn_n7": 32,
-     "bsky_n24": 9,
+     "bsky_n24": 10,
      "short_pct": 54,
      "short_moy_pct": 37
     }
@@ -654,7 +719,7 @@
      "il_y_a_24h": 2,
      "ratio_24h": 0.5,
      "ratio_historique": null,
-     "rang": 142
+     "rang": 141
     },
     "stocktwits": {
      "rang": null,
@@ -662,9 +727,9 @@
     },
     "wikipedia": {
      "chg7_pct": 4.5,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "ratio_8sem": 0.86,
+     "z": -0.56,
+     "moy7": 123
     },
     "youtube": {
      "vues": null,
@@ -712,17 +777,17 @@
      "il_y_a_24h": 1,
      "ratio_24h": 2.0,
      "ratio_historique": null,
-     "rang": 56
+     "rang": 54
     },
     "stocktwits": {
      "rang": null,
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "chg7_pct": 47.1,
+     "ratio_8sem": 1.09,
+     "z": 0.24,
+     "moy7": 274
     },
     "youtube": {
      "vues": null,
@@ -733,18 +798,32 @@
      "achats": null,
      "ventes": null
     },
-    "ext": {}
+    "ext": {
+     "gnews_n24": 2,
+     "gnews_n7": 100,
+     "gdelt_ratio": 2.67,
+     "bsky_n24": 4,
+     "stw_pct_haussier": 100,
+     "short_pct": 59,
+     "short_moy_pct": 60
+    }
    },
-   "contexte": [],
+   "contexte": [
+    "100 % de messages haussiers sur StockTwits (euphorie)"
+   ],
    "thermo": 1,
-   "accel": [],
+   "accel": [
+    "wikipedia"
+   ],
    "precoce": false,
    "precoce_type": null,
    "chaud": false,
-   "vigilance": "calme",
-   "vigilance_fr": "Calme",
+   "vigilance": "jaune",
+   "vigilance_fr": "Vigilance jaune",
    "note": -1.5,
-   "raisons": []
+   "raisons": [
+    "pages Wikipédia +47 % sur 7 jours"
+   ]
   },
   {
    "t": "AVGO",
@@ -777,10 +856,10 @@
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "chg7_pct": -26.7,
+     "ratio_8sem": 0.49,
+     "z": -0.82,
+     "moy7": 48
     },
     "youtube": {
      "vues": null,
@@ -792,7 +871,7 @@
      "ventes": null
     },
     "ext": {
-     "gnews_n24": 2,
+     "gnews_n24": 1,
      "gnews_n7": 100,
      "hn_n7": 1,
      "bsky_n24": 5,
@@ -843,10 +922,10 @@
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "chg7_pct": 5.7,
+     "ratio_8sem": 1.24,
+     "z": 0.86,
+     "moy7": 59
     },
     "youtube": {
      "vues": null,
@@ -957,17 +1036,17 @@
      "il_y_a_24h": 1,
      "ratio_24h": 1.0,
      "ratio_historique": null,
-     "rang": 128
+     "rang": 127
     },
     "stocktwits": {
      "rang": null,
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "chg7_pct": -8.5,
+     "ratio_8sem": 1.26,
+     "z": 0.49,
+     "moy7": 3522
     },
     "youtube": {
      "vues": null,
@@ -1028,10 +1107,10 @@
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "chg7_pct": -23.2,
+     "ratio_8sem": 0.52,
+     "z": -0.58,
+     "moy7": 376
     },
     "youtube": {
      "vues": null,
@@ -1079,14 +1158,14 @@
      "il_y_a_24h": 1,
      "ratio_24h": 1.0,
      "ratio_historique": null,
-     "rang": 67
+     "rang": 66
     },
     "stocktwits": {
      "rang": null,
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
+     "chg7_pct": -17.3,
      "ratio_8sem": 0.53,
      "z": -1.2,
      "moy7": 502
@@ -1101,8 +1180,8 @@
      "ventes": null
     },
     "ext": {
-     "gnews_n24": 3,
-     "gnews_n7": 89,
+     "gnews_n24": 4,
+     "gnews_n7": 87,
      "bsky_n24": 2,
      "stw_pct_haussier": 92,
      "short_pct": 30,
@@ -1153,10 +1232,10 @@
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "chg7_pct": 13.4,
+     "ratio_8sem": 1.14,
+     "z": 0.82,
+     "moy7": 246
     },
     "youtube": {
      "vues": null,
@@ -1211,10 +1290,10 @@
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "chg7_pct": -8.3,
+     "ratio_8sem": 0.9,
+     "z": -0.34,
+     "moy7": 159
     },
     "youtube": {
      "vues": null,
@@ -1269,10 +1348,10 @@
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "chg7_pct": 1.6,
+     "ratio_8sem": 0.92,
+     "z": -0.52,
+     "moy7": 628
     },
     "youtube": {
      "vues": null,
@@ -1327,10 +1406,10 @@
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "chg7_pct": -26.0,
+     "ratio_8sem": 0.59,
+     "z": -1.09,
+     "moy7": 156
     },
     "youtube": {
      "vues": null,
@@ -1378,17 +1457,17 @@
      "il_y_a_24h": 4,
      "ratio_24h": 0.75,
      "ratio_historique": null,
-     "rang": 31
+     "rang": 33
     },
     "stocktwits": {
      "rang": null,
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": 0.85,
-     "z": -0.38,
-     "moy7": 16701
+     "chg7_pct": -9.0,
+     "ratio_8sem": 0.7,
+     "z": -0.99,
+     "moy7": 2143
     },
     "youtube": {
      "vues": null,
@@ -1400,7 +1479,7 @@
      "ventes": null
     },
     "ext": {
-     "gnews_n24": 4,
+     "gnews_n24": 5,
      "gnews_n7": 100,
      "bsky_n24": 8,
      "short_pct": 39,
@@ -1438,21 +1517,21 @@
    "valorisation": "Surévalué",
    "canaux": {
     "reddit": {
-     "mentions": 2,
+     "mentions": 3,
      "il_y_a_24h": 1,
-     "ratio_24h": 2.0,
+     "ratio_24h": 3.0,
      "ratio_historique": null,
-     "rang": 38
+     "rang": 24
     },
     "stocktwits": {
      "rang": null,
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "chg7_pct": -3.9,
+     "ratio_8sem": 0.67,
+     "z": -0.95,
+     "moy7": 1003
     },
     "youtube": {
      "vues": null,
@@ -1508,9 +1587,9 @@
     },
     "wikipedia": {
      "chg7_pct": 3.9,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "ratio_8sem": 0.89,
+     "z": -0.48,
+     "moy7": 233
     },
     "youtube": {
      "vues": null,
@@ -1566,9 +1645,9 @@
     },
     "wikipedia": {
      "chg7_pct": -11.7,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "ratio_8sem": 0.82,
+     "z": -0.36,
+     "moy7": 1261
     },
     "youtube": {
      "vues": null,
@@ -1622,7 +1701,7 @@
      "il_y_a_24h": 1,
      "ratio_24h": 1.0,
      "ratio_historique": null,
-     "rang": 153
+     "rang": 152
     },
     "stocktwits": {
      "rang": null,
@@ -1630,9 +1709,9 @@
     },
     "wikipedia": {
      "chg7_pct": -9.5,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "ratio_8sem": 0.72,
+     "z": -1.0,
+     "moy7": 75
     },
     "youtube": {
      "vues": null,
@@ -1680,14 +1759,14 @@
      "il_y_a_24h": 1,
      "ratio_24h": 1.0,
      "ratio_historique": null,
-     "rang": 69
+     "rang": 68
     },
     "stocktwits": {
      "rang": null,
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
+     "chg7_pct": -15.6,
      "ratio_8sem": 0.73,
      "z": -0.93,
      "moy7": 1800
@@ -1702,7 +1781,7 @@
      "ventes": null
     },
     "ext": {
-     "gnews_n24": 9,
+     "gnews_n24": 10,
      "gnews_n7": 100,
      "hn_n7": 6,
      "bsky_n24": 4,
@@ -1752,10 +1831,10 @@
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "chg7_pct": -28.3,
+     "ratio_8sem": 0.76,
+     "z": -0.49,
+     "moy7": 7179
     },
     "youtube": {
      "vues": null,
@@ -1876,77 +1955,10 @@
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
-    },
-    "youtube": {
-     "vues": null,
-     "ratio": null,
-     "titre": null
-    },
-    "inities": {
-     "achats": null,
-     "ventes": null
-    },
-    "ext": {
-     "gnews_n24": 6,
-     "gnews_n7": 100,
-     "hn_n7": 7,
-     "stw_pct_haussier": 100,
-     "short_pct": 49,
-     "short_moy_pct": 65
-    }
-   },
-   "contexte": [
-    "100 % de messages haussiers sur StockTwits (euphorie)"
-   ],
-   "thermo": 1,
-   "accel": [],
-   "precoce": false,
-   "precoce_type": null,
-   "chaud": false,
-   "vigilance": "jaune",
-   "vigilance_fr": "Vigilance jaune",
-   "note": 0.5,
-   "raisons": []
-  },
-  {
-   "t": "SNOW",
-   "nom": "Snowflake",
-   "ind": "Logiciels et infonuagique",
-   "src": "univers",
-   "prix": 298.45,
-   "chg1d": 1.88,
-   "chg1m": 10.09,
-   "chg3m": -11.16,
-   "rsi": 54.7,
-   "tendance": "Golden Cross",
-   "signal_tech": "ACHAT",
-   "confluence": {
-    "achat": 2,
-    "vente": 2,
-    "verdict": "NEUTRE"
-   },
-   "valorisation": "Surévalué",
-   "canaux": {
-    "reddit": {
-     "mentions": null,
-     "il_y_a_24h": null,
-     "ratio_24h": null,
-     "ratio_historique": null,
-     "rang": null
-    },
-    "stocktwits": {
-     "rang": null,
-     "nouveau": false
-    },
-    "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "chg7_pct": -17.6,
+     "ratio_8sem": 0.75,
+     "z": -1.61,
+     "moy7": 557
     },
     "youtube": {
      "vues": null,
@@ -1965,9 +1977,9 @@
    "precoce": false,
    "precoce_type": null,
    "chaud": false,
-   "vigilance": "calme",
-   "vigilance_fr": "Calme",
-   "note": -0.5,
+   "vigilance": "jaune",
+   "vigilance_fr": "Vigilance jaune",
+   "note": 0.5,
    "raisons": []
   },
   {
@@ -2002,9 +2014,9 @@
     },
     "wikipedia": {
      "chg7_pct": -30.7,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "ratio_8sem": 0.69,
+     "z": -0.72,
+     "moy7": 32
     },
     "youtube": {
      "vues": null,
@@ -2048,21 +2060,21 @@
    "valorisation": "Surévalué",
    "canaux": {
     "reddit": {
-     "mentions": 8,
+     "mentions": 7,
      "il_y_a_24h": 5,
-     "ratio_24h": 1.6,
+     "ratio_24h": 1.4,
      "ratio_historique": null,
-     "rang": 11
+     "rang": 12
     },
     "stocktwits": {
      "rang": null,
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "chg7_pct": 0.2,
+     "ratio_8sem": 0.69,
+     "z": -1.31,
+     "moy7": 1976
     },
     "youtube": {
      "vues": null,
@@ -2110,7 +2122,7 @@
      "il_y_a_24h": 6,
      "ratio_24h": 0.33,
      "ratio_historique": null,
-     "rang": 37
+     "rang": 38
     },
     "stocktwits": {
      "rang": null,
@@ -2118,9 +2130,9 @@
     },
     "wikipedia": {
      "chg7_pct": -13.5,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "ratio_8sem": 0.58,
+     "z": -0.76,
+     "moy7": 1321
     },
     "youtube": {
      "vues": null,
@@ -2175,10 +2187,10 @@
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "chg7_pct": -15.5,
+     "ratio_8sem": 0.84,
+     "z": -1.09,
+     "moy7": 162
     },
     "youtube": {
      "vues": null,
@@ -2233,10 +2245,10 @@
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "chg7_pct": -0.1,
+     "ratio_8sem": 0.94,
+     "z": -0.36,
+     "moy7": 164
     },
     "youtube": {
      "vues": null,
@@ -2292,9 +2304,9 @@
     },
     "wikipedia": {
      "chg7_pct": -29.1,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "ratio_8sem": 0.75,
+     "z": -0.52,
+     "moy7": 27
     },
     "youtube": {
      "vues": null,
@@ -2342,17 +2354,17 @@
      "il_y_a_24h": 1,
      "ratio_24h": 1.0,
      "ratio_historique": null,
-     "rang": 61
+     "rang": 60
     },
     "stocktwits": {
      "rang": null,
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": null,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "chg7_pct": 2.7,
+     "ratio_8sem": 0.96,
+     "z": -0.33,
+     "moy7": 3002
     },
     "youtube": {
      "vues": null,
@@ -2408,9 +2420,9 @@
     },
     "wikipedia": {
      "chg7_pct": -30.1,
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "ratio_8sem": 0.44,
+     "z": -0.35,
+     "moy7": 208
     },
     "youtube": {
      "vues": null,
@@ -2472,12 +2484,12 @@
      "ratio_24h": null
     },
     "wikipedia": {
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "ratio_8sem": 0.83,
+     "z": -0.76,
+     "moy7": 163
     },
     "ext": {
-     "gnews_n24": 1,
+     "gnews_n24": 2,
      "gnews_n7": 100,
      "bsky_n24": 1,
      "short_pct": 28,
@@ -2516,14 +2528,60 @@
      "ratio_24h": null
     },
     "wikipedia": {
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "ratio_8sem": 0.72,
+     "z": -0.64,
+     "moy7": 12
     },
     "ext": {
      "gnews_n7": 10,
      "short_pct": 43,
      "short_moy_pct": 49
+    }
+   },
+   "precoce": false,
+   "chaud": false
+  },
+  {
+   "t": "V",
+   "nom": "Visa Inc",
+   "mentions": null,
+   "il_y_a_24h": null,
+   "ratio_24h": null,
+   "rang_ape": null,
+   "rang_st": 3,
+   "src": "decouverte",
+   "cap_musd": 834106,
+   "prix": 447.41,
+   "chg1d": 1.51,
+   "chg1m": 7.35,
+   "rsi": 66.6,
+   "tendance": "Golden Cross",
+   "signal_tech": "ACHAT",
+   "thermo": 3,
+   "vigilance": "jaune",
+   "vigilance_fr": "Vigilance jaune",
+   "accel": [],
+   "raisons": [],
+   "contexte": [
+    "ventes à découvert à 65 % du volume (moyenne 51 %)"
+   ],
+   "canaux": {
+    "reddit": {
+     "mentions": null,
+     "il_y_a_24h": null,
+     "ratio_24h": null
+    },
+    "wikipedia": {
+     "ratio_8sem": 0.83,
+     "z": -1.48,
+     "moy7": 513
+    },
+    "ext": {
+     "gnews_n24": 6,
+     "gnews_n7": 100,
+     "hn_n7": 2,
+     "short_pct": 65,
+     "short_moy_pct": 51
     }
    },
    "precoce": false,
@@ -2536,7 +2594,7 @@
    "il_y_a_24h": null,
    "ratio_24h": null,
    "rang_ape": null,
-   "rang_st": 4,
+   "rang_st": 7,
    "src": "decouverte",
    "cap_musd": 55429,
    "prix": 84.25,
@@ -2545,15 +2603,11 @@
    "rsi": 54.1,
    "tendance": "Golden Cross",
    "signal_tech": "ACHAT",
-   "thermo": 3,
+   "thermo": 2,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "accel": [
-    "nouvelles"
-   ],
-   "raisons": [
-    "couverture médiatique ×6,4 (GDELT, 3 jours vs 18)"
-   ],
+   "accel": [],
+   "raisons": [],
    "contexte": [],
    "canaux": {
     "reddit": {
@@ -2567,101 +2621,11 @@
      "moy7": 2909
     },
     "ext": {
-     "gnews_n24": 7,
+     "gnews_n24": 6,
      "gnews_n7": 100,
-     "gdelt_ratio": 6.4,
      "stw_pct_haussier": 70,
      "short_pct": 59,
      "short_moy_pct": 62
-    }
-   },
-   "precoce": false,
-   "chaud": false
-  },
-  {
-   "t": "V",
-   "nom": "Visa Inc",
-   "mentions": null,
-   "il_y_a_24h": null,
-   "ratio_24h": null,
-   "rang_ape": null,
-   "rang_st": 6,
-   "src": "decouverte",
-   "cap_musd": 834106,
-   "prix": 447.41,
-   "chg1d": 1.51,
-   "chg1m": 7.35,
-   "rsi": 66.6,
-   "tendance": "Golden Cross",
-   "signal_tech": "ACHAT",
-   "thermo": 2,
-   "vigilance": "calme",
-   "vigilance_fr": "Calme",
-   "accel": [],
-   "raisons": [],
-   "contexte": [
-    "ventes à découvert à 65 % du volume (moyenne 51 %)"
-   ],
-   "canaux": {
-    "reddit": {
-     "mentions": null,
-     "il_y_a_24h": null,
-     "ratio_24h": null
-    },
-    "wikipedia": {
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
-    },
-    "ext": {
-     "gnews_n24": 8,
-     "gnews_n7": 100,
-     "hn_n7": 2,
-     "short_pct": 65,
-     "short_moy_pct": 51
-    }
-   },
-   "precoce": false,
-   "chaud": false
-  },
-  {
-   "t": "MELI",
-   "nom": "MercadoLibre",
-   "mentions": 1,
-   "il_y_a_24h": null,
-   "ratio_24h": null,
-   "rang_ape": 155,
-   "rang_st": 10,
-   "src": "decouverte",
-   "cap_musd": 77556,
-   "prix": 1529.8,
-   "chg1d": 0.82,
-   "chg1m": 5.48,
-   "rsi": 55.4,
-   "tendance": "Death Cross",
-   "signal_tech": "PRUDENCE",
-   "thermo": 2,
-   "vigilance": "calme",
-   "vigilance_fr": "Calme",
-   "accel": [],
-   "raisons": [],
-   "contexte": [],
-   "canaux": {
-    "reddit": {
-     "mentions": 1,
-     "il_y_a_24h": null,
-     "ratio_24h": null
-    },
-    "wikipedia": {
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
-    },
-    "ext": {
-     "gnews_n24": 2,
-     "gnews_n7": 38,
-     "short_pct": 35,
-     "short_moy_pct": 37
     }
    },
    "precoce": false,
@@ -2674,7 +2638,7 @@
    "il_y_a_24h": 1,
    "ratio_24h": 1.0,
    "rang_ape": 192,
-   "rang_st": 13,
+   "rang_st": 10,
    "src": "decouverte",
    "cap_musd": 285245,
    "prix": 211.38,
@@ -2698,9 +2662,9 @@
      "ratio_24h": 1.0
     },
     "wikipedia": {
-     "ratio_8sem": null,
-     "z": null,
-     "moy7": null
+     "ratio_8sem": 0.87,
+     "z": -0.81,
+     "moy7": 754
     },
     "ext": {
      "gnews_n24": 3,
@@ -2711,13 +2675,64 @@
    },
    "precoce": false,
    "chaud": false
+  },
+  {
+   "t": "MP",
+   "nom": "MP Materials Corporation",
+   "mentions": null,
+   "il_y_a_24h": null,
+   "ratio_24h": null,
+   "rang_ape": null,
+   "rang_st": 12,
+   "src": "decouverte",
+   "cap_musd": 7409,
+   "prix": 41.56,
+   "chg1d": 3.69,
+   "chg1m": 15.73,
+   "rsi": 60.6,
+   "tendance": "Death Cross",
+   "signal_tech": "PRUDENCE",
+   "thermo": 2,
+   "vigilance": "jaune",
+   "vigilance_fr": "Vigilance jaune",
+   "accel": [
+    "wikipedia"
+   ],
+   "raisons": [
+    "pages Wikipédia ×1,49 vs 8 semaines"
+   ],
+   "contexte": [
+    "ventes à découvert à 63 % du volume (moyenne 52 %)",
+    "92 % de messages haussiers sur StockTwits (euphorie)"
+   ],
+   "canaux": {
+    "reddit": {
+     "mentions": null,
+     "il_y_a_24h": null,
+     "ratio_24h": null
+    },
+    "wikipedia": {
+     "ratio_8sem": 1.49,
+     "z": 2.18,
+     "moy7": 126
+    },
+    "ext": {
+     "gnews_n24": 1,
+     "gnews_n7": 100,
+     "stw_pct_haussier": 92,
+     "short_pct": 63,
+     "short_moy_pct": 52
+    }
+   },
+   "precoce": false,
+   "chaud": false
   }
  ],
  "crypto_tendance": [
   {
    "symbole": "CHONK",
    "nom": "Le Chonk",
-   "rang_capitalisation": 679
+   "rang_capitalisation": 507
   },
   {
    "symbole": "ZEC",
@@ -2730,14 +2745,14 @@
    "rang_capitalisation": 58
   },
   {
-   "symbole": "BTC",
-   "nom": "Bitcoin",
-   "rang_capitalisation": 1
+   "symbole": "STRK",
+   "nom": "Starknet",
+   "rang_capitalisation": 98
   },
   {
-   "symbole": "SOL",
-   "nom": "Solana",
-   "rang_capitalisation": 7
+   "symbole": "SPX",
+   "nom": "SPX6900",
+   "rang_capitalisation": 126
   }
  ],
  "sources": [
