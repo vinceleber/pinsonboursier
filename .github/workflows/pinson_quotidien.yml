@@ -9,7 +9,7 @@ on:
     - cron: "23 1 * * 2-6"
     - cron: "23 9 * * 2-6"
   push:
-    branches: [main, site-bilingue]
+    branches: [main]
     paths: ["bot/**", "watchlist.json", "pinson.json", ".github/workflows/pinson_quotidien.yml"]
   workflow_dispatch:
     inputs:
