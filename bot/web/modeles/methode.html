@@ -28,7 +28,7 @@
   <h2>{{ t("Les sources, au dernier relevé","The sources, as of the last reading") }}</h2>
   <table class="simple sources"><thead><tr><th>Source</th><th>{{ t("Ce qu'elle mesure","What it measures") }}</th><th>{{ t("État","Status") }}</th></tr></thead><tbody>
   {% for s in radar.sources if s.n in SOURCES %}{% set d = SOURCES[s.n] %}
-    <tr><th scope="row">{{ d.nom[0 if lang == "fr" else 1] }}</th><td>{{ d.mesure[0 if lang == "fr" else 1] }}</td><td><span class="etat {{ 'ok' if s.ok else 'non' }}">{% if s.ok %}{{ t("A répondu","Responded") }}{% elif d.cle and (s.note or s.n in ["SEC EDGAR","YouTube"]) %}{{ t("Pas encore branchée","Not connected yet") }}{% else %}{{ t("Muette","No response") }}{% endif %}</span></td></tr>
+    <tr><th scope="row">{{ d.nom[0 if lang == "fr" else 1] }}</th><td>{{ d.mesure[0 if lang == "fr" else 1] }}</td><td><span class="etat {{ 'ok' if s.ok else 'non' }}">{% if s.ok %}{{ t("A répondu","Responded") }}{% elif d.cle and (s.get("note") or s.n in ["SEC EDGAR","YouTube"]) %}{{ t("Pas encore branchée","Not connected yet") }}{% else %}{{ t("Muette","No response") }}{% endif %}</span></td></tr>
   {% endfor %}
   </tbody></table>
   <p class="note">{{ t("X, TikTok et Facebook n'offrent pas d'accès gratuit exploitable ; ils ne sont pas couverts.","X, TikTok and Facebook offer no usable free access; they are not covered.") }}</p>

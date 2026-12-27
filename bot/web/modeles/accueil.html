@@ -46,7 +46,7 @@
       {{ nom(x, lien) }}
       {{ thermo(x.thermo, t) }}
       <p>{% set r = raisons(x) + contexte(x) %}{% if r %}{{ (r | join(t(" ; ","; "))) | capitalize_premier }}.{% else %}{{ t("Attention soutenue, sans accélération particulière.","Steady attention, no particular acceleration.") }}{% endif %}{% if x.vigilance != "calme" %} <strong class="vig {{ x.vigilance }}">{{ vig(x.vigilance) }}</strong>{% endif %}</p>
-      <span class="men"><b>{{ f.nombre(x.mentions) }}</b> {{ t("mentions Reddit","Reddit mentions") }}</span>
+      <span class="men"><b>{{ f.nombre(x.mentions) if x.mentions is not none else "–" }}</b> {{ t("mentions Reddit","Reddit mentions") }}</span>
       {{ etincelle(x.spark) }}
       <span class="prix"><b>{{ f.prix(x.prix, x.t) }}</b> {{ var(x.chg1d, f) }}</span>
     </li>
@@ -56,7 +56,7 @@
 </section>
 
 <section class="bande">
-  <div class="cadre deux">
+  <div class="cadre deux{% if not precoces %} seule{% endif %}">
     <div>
       <h2>{{ t("Signaux précoces","Early signals") }}</h2>
       <p>{{ t("L'attention monte sur au moins deux canaux discrets alors que Reddit dort encore. C'est un signal d'attention, pas une garantie de hausse.","Attention is rising on at least two quieter channels while Reddit is still asleep. It is an attention signal, not a promise of gains.") }}</p>
@@ -75,7 +75,7 @@
       {% if decs %}
       <ul class="cartes">
         {% for x in decs %}
-        <li>{{ nom(x, lien) }} {{ thermo(x.thermo, t) }}<p>{% if raisons(x) %}{{ raisons(x) | join(t(" ; ","; ")) | capitalize_premier }}.{% elif x.mentions %}{{ f.nombre(x.mentions) }} {{ t("mentions sur Reddit.","mentions on Reddit.") }}{% elif x.rang_st %}{{ t("Rang " ~ x.rang_st ~ " des tendances StockTwits.","Number " ~ x.rang_st ~ " on StockTwits trending.") }}{% else %}{{ t("En tendance sur Yahoo Finance.","Trending on Yahoo Finance.") }}{% endif %}</p>
+        <li>{{ nom(x, lien) }} {{ thermo(x.thermo, t) }}<p>{% set r = raisons(x) + contexte(x) %}{% if r %}{{ r | join(t(" ; ","; ")) | capitalize_premier }}.{% elif x.mentions %}{{ f.nombre(x.mentions) }} {{ t("mentions sur Reddit.","mentions on Reddit.") }}{% else %}{{ t("En tendance sur Yahoo Finance.","Trending on Yahoo Finance.") }}{% endif %}</p>
           <p class="note">{{ f.prix(x.prix, x.t) }}, {{ var(x.chg1d, f) }} {{ t("à la dernière séance","last session") }}. {{ t("Capitalisation","Market cap") }} {{ f.grand(x.cap_musd) }}.</p></li>
         {% endfor %}
       </ul>

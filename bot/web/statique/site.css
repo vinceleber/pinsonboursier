@@ -85,3 +85,4 @@ input,select{font:450 16px Montserrat,sans-serif;color:var(--encre);background:v
 @media(max-width:600px){.tete nav a{padding:11px 9px;font-size:14px}.fiche.large,.secteur ul{columns:1}.graphe{height:300px}.triable th:first-child{max-width:46vw}.verdict{flex-wrap:wrap;padding:18px}.chiffres{gap:18px 28px}.chiffres dd{font-size:22px}
 .sources thead{display:none}.sources tr{display:grid;padding-block:10px;border-bottom:1px solid var(--trait)}.sources th,.sources td{border:0;padding:2px 0}}
 @media print{.tete nav,.langue,.periodes,.filtres{display:none}}
+.seule{grid-template-columns:minmax(0,1fr)}.seule .cartes{grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}

@@ -87,45 +87,55 @@ def fetch_stocktwits() -> Dict[str, Any]:
 
 
 # ── Wikipédia (attention du grand public) ────────────────────────────────────
-def fetch_wikipedia(titles: Dict[str, str]) -> Dict[str, Any]:
-    """titles : {ticker: titre de l'article anglais}. Compare les 7 derniers jours aux 7 jours précédents."""
-    end = datetime.now(timezone.utc).date() - timedelta(days=1)       # J-1 : la journée en cours est incomplète
-    start = end - timedelta(days=13)
-    res: Dict[str, Any] = {}
-    fails = 0
-    for tkr, title in titles.items():
-        try:
-            url = ("https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/"
-                   f"{requests.utils.quote(title, safe='')}/daily/{start:%Y%m%d}/{end:%Y%m%d}")
-            items = _get_json(url)["items"]
-            views = [i["views"] for i in items]
-            if len(views) >= 14:
-                last, prev = sum(views[-7:]) / 7.0, sum(views[-14:-7]) / 7.0
-                res[tkr] = {"avg7": last, "prev7": prev, "chg": (last / prev - 1) * 100 if prev else None}
-            time.sleep(0.15)
-        except Exception:
-            fails += 1
-    if fails and not res:
-        print("[WARN] Wikipédia indisponible")
-    return {"available": bool(res), "by_ticker": res}
+WIKI_UA = "LePinsonBoursier/1.0 (https://github.com/vinceleber/pinsonboursier)"     # Wikimedia exige un agent identifiable
+_WIKI_CACHE: Dict[Any, Any] = {}
 
 
 def fetch_wikipedia_series(titles: Dict[str, str], days: int = 365) -> Dict[str, Any]:
-    """Pages vues quotidiennes sur `days` jours (rétro-remplissage de l'historique d'attention). {ticker: {d: [...], v: [...]}}"""
-    end = datetime.now(timezone.utc).date() - timedelta(days=1)
+    """Pages vues quotidiennes sur `days` jours. {ticker: {d: [...], v: [...]}}
+    Une requête par article, espacée et reprise en cas de 429 : Wikimedia refuse les rafales venant des serveurs partagés."""
+    end = datetime.now(timezone.utc).date() - timedelta(days=1)       # J-1 : la journée en cours est incomplète
     start = end - timedelta(days=days - 1)
     out: Dict[str, Any] = {}
+    refus = 0
     for tkr, title in titles.items():
-        try:
-            url = ("https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/"
-                   f"{requests.utils.quote(title, safe='')}/daily/{start:%Y%m%d}/{end:%Y%m%d}")
-            items = _get_json(url, timeout=25)["items"]
-            out[tkr] = {"d": [f"{i['timestamp'][:4]}-{i['timestamp'][4:6]}-{i['timestamp'][6:8]}" for i in items],
-                        "v": [i["views"] for i in items]}
-            time.sleep(0.15)
-        except Exception:
-            pass
+        cle = (title, days)
+        if cle in _WIKI_CACHE:
+            out[tkr] = _WIKI_CACHE[cle]
+            continue
+        if refus >= 4:                                                # quatre articles de suite refusés : on arrête
+            break
+        url = ("https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/"
+               f"{requests.utils.quote(title, safe='')}/daily/{start:%Y%m%d}/{end:%Y%m%d}")
+        for essai in range(3):
+            try:
+                r = requests.get(url, headers={"User-Agent": WIKI_UA, "Accept": "application/json"}, timeout=25)
+                if r.status_code == 429 and essai < 2:
+                    time.sleep(min(30, _num(r.headers.get("Retry-After"), 0) or 5 * (essai + 1)))
+                    continue
+                r.raise_for_status()
+                items = r.json()["items"]
+                out[tkr] = _WIKI_CACHE[cle] = {
+                    "d": [f"{i['timestamp'][:4]}-{i['timestamp'][4:6]}-{i['timestamp'][6:8]}" for i in items],
+                    "v": [i["views"] for i in items]}
+                refus = 0
+            except Exception as e:                                    # noqa: BLE001
+                refus += 1
+                print(f"[WARN] Wikipédia {tkr} ({title}) : {e}")
+            break
+        time.sleep(0.6)
     return out
+
+
+def fetch_wikipedia(titles: Dict[str, str]) -> Dict[str, Any]:
+    """titles : {ticker: titre de l'article anglais}. Compare les 7 derniers jours aux 7 jours précédents."""
+    res: Dict[str, Any] = {}
+    for tkr, s in fetch_wikipedia_series(titles).items():
+        v = s["v"]
+        if len(v) >= 14:
+            last, prev = sum(v[-7:]) / 7.0, sum(v[-14:-7]) / 7.0
+            res[tkr] = {"avg7": last, "prev7": prev, "chg": (last / prev - 1) * 100 if prev else None}
+    return {"available": bool(res), "by_ticker": res}
 
 
 # ── Google Trends (au mieux) ─────────────────────────────────────────────────

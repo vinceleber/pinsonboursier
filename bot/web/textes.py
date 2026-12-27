@@ -100,6 +100,9 @@ def raisons(x, lang, f):
 def contexte(x, lang, f):
     """Éléments à connaître avant de s'emballer."""
     fr, e, out = lang == "fr", ((x.get("canaux") or {}).get("ext") or {}), []
+    st = ((x.get("canaux") or {}).get("stocktwits") or {}).get("rang") or x.get("rang_st")
+    if st:
+        out.append(f"{st}{'er' if st == 1 else 'e'} rang des tendances StockTwits" if fr else f"number {st} on StockTwits trending")
     if e.get("resultats_le"):
         out.append(f"résultats prévus le {f.date(e['resultats_le'], False)}" if fr else f"earnings expected {f.date(e['resultats_le'], False)}")
     if e.get("yahoo_tendance"):
