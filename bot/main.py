@@ -69,8 +69,8 @@ def main() -> int:
         return 0
 
     print("[4/4] Envoi Gmail ...")
-    cfg = {"GMAIL_FROM": os.environ.get("GMAIL_FROM", ""),
-           "GMAIL_APP_PASSWORD": os.environ.get("GMAIL_APP_PASSWORD", "").replace(" ", ""),
+    cfg = {"GMAIL_FROM": os.environ.get("GMAIL_FROM", "").strip(),
+           "GMAIL_APP_PASSWORD": "".join(os.environ.get("GMAIL_APP_PASSWORD", "").split()),
            "TO_EMAILS": [e.strip() for e in os.environ.get("TO_EMAILS", "").split(",") if e.strip()]}
     try:
         send_gmail(cfg, str(pdf), data)

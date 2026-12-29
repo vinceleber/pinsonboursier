@@ -49,6 +49,31 @@ Le rapport complet (analyse technique, listes sous-évaluées / surévaluées, m
 </div></body></html>"""
 
 
+def _envoyer(sender: str, password: str, recipients: list, texte: str) -> None:
+    """Port 465, puis 587 si Gmail coupe la connexion. L'erreur dit à quelle étape l'envoi s'est arrêté (jamais les secrets)."""
+    ctx, erreurs = ssl.create_default_context(), []
+    for port in (465, 587):
+        etape = "connexion"
+        try:
+            with (smtplib.SMTP_SSL("smtp.gmail.com", port, context=ctx, timeout=60) if port == 465
+                  else smtplib.SMTP("smtp.gmail.com", port, timeout=60)) as s:
+                if port == 587:
+                    s.starttls(context=ctx)
+                etape = "ouverture de session"
+                s.login(sender, password)
+                etape = "envoi du message"
+                s.sendmail(sender, recipients, texte)
+                return
+        except smtplib.SMTPAuthenticationError as e:             # refus clair : inutile d'essayer l'autre port
+            raise RuntimeError(f"Gmail refuse l'adresse ou le mot de passe d'application (code {e.smtp_code})") from None
+        except (smtplib.SMTPServerDisconnected, OSError) as e:
+            erreurs.append(f"port {port}, {etape} : {e}")
+            if etape == "envoi du message":                      # le message est peut-être parti : ne pas risquer un doublon
+                break
+    indice = "" if len(password) == 16 else f" — le mot de passe d'application a {len(password)} caractères au lieu de 16"
+    raise RuntimeError("; ".join(erreurs) + indice)
+
+
 def send_gmail(config: dict, pdf_path: str, data: dict) -> None:
     sender, password, recipients = config["GMAIL_FROM"], config["GMAIL_APP_PASSWORD"], config["TO_EMAILS"]
     if not (sender and password and recipients):
@@ -64,7 +89,5 @@ def send_gmail(config: dict, pdf_path: str, data: dict) -> None:
     encoders.encode_base64(part)
     part.add_header("Content-Disposition", "attachment", filename=p.name)
     msg.attach(part)
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context()) as s:
-        s.login(sender, password)
-        s.sendmail(sender, recipients, msg.as_string())
+    _envoyer(sender, password, recipients, msg.as_string())
     print(f"  [OK] Courriel envoyé à {len(recipients)} destinataire(s)")
