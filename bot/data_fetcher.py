@@ -131,12 +131,12 @@ def fetch_quotes(tickers: List[str]) -> Dict[str, Dict[str, Any]]:
         closes = data["Close"]
         if isinstance(closes, pd.Series):
             closes = closes.to_frame(tickers[0])
-        # Yahoo oublie parfois un titre dans une grosse demande : on le redemande seul, sinon sa page disparaîtrait du site
-        for t in [t for t in tickers if t not in closes.columns or closes[t].dropna().empty][:8]:
+        # Yahoo oublie ou tronque parfois un titre dans une grosse demande (sous 30 séances, le site l'écarte) : on le redemande seul, sinon sa page disparaîtrait du site
+        for t in [t for t in tickers if t not in closes.columns or closes[t].count() < 30][:8]:
             time.sleep(1)
             try:
                 seul = yf.Ticker(t).history(period="5y", interval="1d", auto_adjust=True)["Close"].dropna()
-                if len(seul):
+                if len(seul) > (closes[t].count() if t in closes.columns else 0):
                     seul.index = seul.index.tz_localize(None).normalize()
                     closes = closes.drop(columns=[t], errors="ignore").join(seul.rename(t), how="outer")
                     print(f"  [OK] {t} récupéré au deuxième essai")
