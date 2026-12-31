@@ -3,28 +3,28 @@
  "date_fr": "30 décembre 2026",
  "demo": false,
  "marche": {
-  "fg": 49,
-  "fg_label": "Neutre",
+  "fg": 44,
+  "fg_label": "Peur",
   "fg_hist": [
    49,
    52,
    52,
    51,
-   49,
-   49,
-   49
+   51,
+   44,
+   44
   ],
-  "fg_crypto": 10,
+  "fg_crypto": 19,
   "fg_crypto_label": "Peur extrême",
-  "vix": 15.58,
+  "vix": 16.82,
   "pct_au_dessus_ma200": 55.3,
   "aaii_ecart": -8.9,
   "aaii_date": "2026-10-21",
-  "meteo_code": "variable",
-  "meteo_label": "Temps variable",
-  "sp500_1j": -0.34,
-  "nasdaq_1j": -0.61,
-  "tsx_1j": 0.21
+  "meteo_code": "nuageux",
+  "meteo_label": "Ciel nuageux (peur)",
+  "sp500_1j": -0.84,
+  "nasdaq_1j": -0.83,
+  "tsx_1j": -0.6
  },
  "titres": [
   {
@@ -40,21 +40,21 @@
    "tendance": "Golden Cross",
    "signal_tech": "ACHAT",
    "confluence": {
-    "achat": 3,
+    "achat": 4,
     "vente": 1,
-    "verdict": "NEUTRE"
+    "verdict": "ACHAT"
    },
    "valorisation": "Surévalué",
    "canaux": {
     "reddit": {
-     "mentions": 27,
-     "il_y_a_24h": 5,
-     "ratio_24h": 5.4,
+     "mentions": 50,
+     "il_y_a_24h": 25,
+     "ratio_24h": 2.0,
      "ratio_historique": null,
-     "rang": 12
+     "rang": 6
     },
     "stocktwits": {
-     "rang": 11,
+     "rang": 2,
      "nouveau": true
     },
     "wikipedia": {
@@ -73,11 +73,11 @@
      "ventes": null
     },
     "ext": {
-     "gnews_n24": 23,
+     "gnews_n24": 25,
      "gnews_n7": 100,
-     "hn_n7": 3,
-     "bsky_n24": 8,
-     "stw_pct_haussier": 77,
+     "hn_n7": 2,
+     "bsky_n24": 18,
+     "stw_pct_haussier": 79,
      "short_pct": 61,
      "short_moy_pct": 60,
      "yahoo_tendance": true
@@ -96,114 +96,47 @@
    "chaud": true,
    "vigilance": "jaune",
    "vigilance_fr": "Vigilance jaune",
-   "note": 0.5,
+   "note": 1.0,
    "raisons": [
-    "mentions Reddit ×5,4",
+    "mentions Reddit ×2,0",
     "entrée dans les tendances StockTwits"
    ]
   },
   {
-   "t": "CSCO",
-   "nom": "Cisco Systems",
+   "t": "CRWD",
+   "nom": "CrowdStrike",
    "ind": "Cybersécurité et réseaux",
    "src": "univers",
-   "prix": 134.95,
-   "chg1d": 2.08,
-   "chg1m": 39.07,
-   "chg3m": 26.68,
-   "rsi": 76.2,
+   "prix": 263.13,
+   "chg1d": 1.48,
+   "chg1m": 21.15,
+   "chg3m": 0.15,
+   "rsi": 60.3,
    "tendance": "Golden Cross",
-   "signal_tech": "NEUTRE",
+   "signal_tech": "ACHAT",
    "confluence": {
-    "achat": 2,
+    "achat": 4,
     "vente": 1,
-    "verdict": "NEUTRE"
-   },
-   "valorisation": "Sous-évalué",
-   "canaux": {
-    "reddit": {
-     "mentions": 1,
-     "il_y_a_24h": 1,
-     "ratio_24h": 1.0,
-     "ratio_historique": null,
-     "rang": 152
-    },
-    "stocktwits": {
-     "rang": 13,
-     "nouveau": false
-    },
-    "wikipedia": {
-     "chg7_pct": -7.1,
-     "ratio_8sem": 0.56,
-     "z": -1.07,
-     "moy7": 519
-    },
-    "youtube": {
-     "vues": null,
-     "ratio": null,
-     "titre": null
-    },
-    "inities": {
-     "achats": null,
-     "ventes": null
-    },
-    "ext": {
-     "gnews_n24": 19,
-     "gnews_n7": 63,
-     "bsky_n24": 11,
-     "short_pct": 46,
-     "short_moy_pct": 42,
-     "yahoo_tendance": true
-    }
-   },
-   "contexte": [
-    "tendance Yahoo Finance (US)"
-   ],
-   "thermo": 4,
-   "accel": [],
-   "precoce": false,
-   "precoce_type": null,
-   "chaud": true,
-   "vigilance": "orange",
-   "vigilance_fr": "Vigilance orange",
-   "note": 0.0,
-   "raisons": []
-  },
-  {
-   "t": "FTNT",
-   "nom": "Fortinet",
-   "ind": "Cybersécurité et réseaux",
-   "src": "univers",
-   "prix": 208.01,
-   "chg1d": 2.57,
-   "chg1m": 49.13,
-   "chg3m": 18.21,
-   "rsi": 75.3,
-   "tendance": "Golden Cross",
-   "signal_tech": "NEUTRE",
-   "confluence": {
-    "achat": 2,
-    "vente": 1,
-    "verdict": "NEUTRE"
+    "verdict": "ACHAT"
    },
    "valorisation": "Surévalué",
    "canaux": {
     "reddit": {
-     "mentions": 1,
-     "il_y_a_24h": null,
-     "ratio_24h": null,
+     "mentions": 23,
+     "il_y_a_24h": 6,
+     "ratio_24h": 3.83,
      "ratio_historique": null,
-     "rang": 177
+     "rang": 16
     },
     "stocktwits": {
-     "rang": 9,
-     "nouveau": false
+     "rang": 11,
+     "nouveau": true
     },
     "wikipedia": {
-     "chg7_pct": -18.8,
-     "ratio_8sem": 0.59,
-     "z": -1.04,
-     "moy7": 155
+     "chg7_pct": -28.7,
+     "ratio_8sem": 0.51,
+     "z": -0.59,
+     "moy7": 345
     },
     "youtube": {
      "vues": null,
@@ -215,10 +148,12 @@
      "ventes": null
     },
     "ext": {
-     "gnews_n24": 22,
+     "gnews_n24": 37,
      "gnews_n7": 100,
-     "bsky_n24": 6,
-     "short_pct": 56,
+     "gdelt_ratio": 35.05,
+     "bsky_n24": 37,
+     "stw_pct_haussier": 67,
+     "short_pct": 44,
      "short_moy_pct": 45,
      "yahoo_tendance": true
     }
@@ -227,14 +162,22 @@
     "tendance Yahoo Finance (US)"
    ],
    "thermo": 4,
-   "accel": [],
+   "accel": [
+    "reddit",
+    "stocktwits",
+    "nouvelles"
+   ],
    "precoce": false,
    "precoce_type": null,
    "chaud": true,
-   "vigilance": "orange",
-   "vigilance_fr": "Vigilance orange",
-   "note": -2.0,
-   "raisons": []
+   "vigilance": "calme",
+   "vigilance_fr": "Calme",
+   "note": 1.0,
+   "raisons": [
+    "mentions Reddit ×3,83",
+    "entrée dans les tendances StockTwits",
+    "couverture médiatique ×35,05 (GDELT, 3 jours vs 18)"
+   ]
   },
   {
    "t": "GOOGL",
@@ -249,18 +192,18 @@
    "tendance": "Death Cross",
    "signal_tech": "PRUDENCE",
    "confluence": {
-    "achat": 2,
+    "achat": 3,
     "vente": 1,
     "verdict": "NEUTRE"
    },
    "valorisation": "Sous-évalué",
    "canaux": {
     "reddit": {
-     "mentions": 69,
-     "il_y_a_24h": 21,
-     "ratio_24h": 3.29,
-     "ratio_historique": 7.67,
-     "rang": 5
+     "mentions": 27,
+     "il_y_a_24h": 70,
+     "ratio_24h": 0.39,
+     "ratio_historique": 3.0,
+     "rang": 11
     },
     "stocktwits": {
      "rang": null,
@@ -282,29 +225,30 @@
      "ventes": null
     },
     "ext": {
-     "gnews_n24": 28,
+     "gnews_n24": 21,
      "gnews_n7": 100,
+     "gdelt_ratio": 24.22,
      "hn_n7": 1,
-     "short_pct": 26,
-     "short_moy_pct": 34,
-     "yahoo_tendance": true
+     "bsky_n24": 57,
+     "short_pct": 27,
+     "short_moy_pct": 34
     }
    },
-   "contexte": [
-    "tendance Yahoo Finance (CA)"
-   ],
+   "contexte": [],
    "thermo": 4,
    "accel": [
-    "reddit"
+    "reddit",
+    "nouvelles"
    ],
    "precoce": false,
    "precoce_type": null,
    "chaud": true,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": 1.5,
+   "note": 2.0,
    "raisons": [
-    "mentions Reddit ×3,29"
+    "mentions Reddit ×3,0",
+    "couverture médiatique ×24,22 (GDELT, 3 jours vs 18)"
    ]
   },
   {
@@ -320,18 +264,18 @@
    "tendance": "Death Cross",
    "signal_tech": "PRUDENCE",
    "confluence": {
-    "achat": 3,
+    "achat": 4,
     "vente": 1,
-    "verdict": "NEUTRE"
+    "verdict": "ACHAT"
    },
    "valorisation": "Sous-évalué",
    "canaux": {
     "reddit": {
-     "mentions": 230,
-     "il_y_a_24h": 87,
-     "ratio_24h": 2.64,
-     "ratio_historique": 8.52,
-     "rang": 2
+     "mentions": 154,
+     "il_y_a_24h": 211,
+     "ratio_24h": 0.73,
+     "ratio_historique": 5.7,
+     "rang": 3
     },
     "stocktwits": {
      "rang": null,
@@ -353,12 +297,12 @@
      "ventes": null
     },
     "ext": {
-     "gnews_n24": 25,
+     "gnews_n24": 24,
      "gnews_n7": 100,
      "hn_n7": 2,
-     "stw_pct_haussier": 82,
-     "short_pct": 41,
-     "short_moy_pct": 38
+     "stw_pct_haussier": 57,
+     "short_pct": 38,
+     "short_moy_pct": 39
     }
    },
    "contexte": [],
@@ -371,226 +315,9 @@
    "chaud": true,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": 2.0,
+   "note": 2.5,
    "raisons": [
-    "mentions Reddit ×2,64"
-   ]
-  },
-  {
-   "t": "PANW",
-   "nom": "Palo Alto Networks",
-   "ind": "Cybersécurité et réseaux",
-   "src": "univers",
-   "prix": 507.71,
-   "chg1d": 1.52,
-   "chg1m": 38.43,
-   "chg3m": 30.71,
-   "rsi": 73.3,
-   "tendance": "Golden Cross",
-   "signal_tech": "NEUTRE",
-   "confluence": {
-    "achat": 3,
-    "vente": 2,
-    "verdict": "NEUTRE"
-   },
-   "valorisation": "Surévalué",
-   "canaux": {
-    "reddit": {
-     "mentions": 15,
-     "il_y_a_24h": 1,
-     "ratio_24h": 15.0,
-     "ratio_historique": null,
-     "rang": 19
-    },
-    "stocktwits": {
-     "rang": 30,
-     "nouveau": false
-    },
-    "wikipedia": {
-     "chg7_pct": -10.7,
-     "ratio_8sem": 0.75,
-     "z": -0.6,
-     "moy7": 462
-    },
-    "youtube": {
-     "vues": null,
-     "ratio": null,
-     "titre": null
-    },
-    "inities": {
-     "achats": null,
-     "ventes": null
-    },
-    "ext": {
-     "gnews_n24": 17,
-     "gnews_n7": 100,
-     "gdelt_ratio": 12.44,
-     "bsky_n24": 16,
-     "stw_pct_haussier": 43,
-     "short_pct": 52,
-     "short_moy_pct": 55,
-     "yahoo_tendance": true
-    }
-   },
-   "contexte": [
-    "tendance Yahoo Finance (US)"
-   ],
-   "thermo": 4,
-   "accel": [
-    "reddit",
-    "nouvelles"
-   ],
-   "precoce": false,
-   "precoce_type": null,
-   "chaud": true,
-   "vigilance": "orange",
-   "vigilance_fr": "Vigilance orange",
-   "note": -2.0,
-   "raisons": [
-    "mentions Reddit ×15,0",
-    "couverture médiatique ×12,44 (GDELT, 3 jours vs 18)"
-   ]
-  },
-  {
-   "t": "ASML",
-   "nom": "ASML Holding",
-   "ind": "Semi-conducteurs",
-   "src": "univers",
-   "prix": 1375.28,
-   "chg1d": -1.91,
-   "chg1m": 3.73,
-   "chg3m": -24.93,
-   "rsi": 50.1,
-   "tendance": "Death Cross",
-   "signal_tech": "PRUDENCE",
-   "confluence": {
-    "achat": 1,
-    "vente": 1,
-    "verdict": "NEUTRE"
-   },
-   "valorisation": "N/D",
-   "canaux": {
-    "reddit": {
-     "mentions": 2,
-     "il_y_a_24h": 4,
-     "ratio_24h": 0.5,
-     "ratio_historique": 1.0,
-     "rang": 120
-    },
-    "stocktwits": {
-     "rang": 27,
-     "nouveau": true
-    },
-    "wikipedia": {
-     "chg7_pct": 11.4,
-     "ratio_8sem": 0.9,
-     "z": -0.39,
-     "moy7": 129
-    },
-    "youtube": {
-     "vues": null,
-     "ratio": null,
-     "titre": null
-    },
-    "inities": {
-     "achats": null,
-     "ventes": null
-    },
-    "ext": {
-     "gnews_n24": 25,
-     "gnews_n7": 100,
-     "hn_n7": 2,
-     "short_pct": 34,
-     "short_moy_pct": 42
-    }
-   },
-   "contexte": [],
-   "thermo": 3,
-   "accel": [
-    "stocktwits"
-   ],
-   "precoce": false,
-   "precoce_type": null,
-   "chaud": false,
-   "vigilance": "calme",
-   "vigilance_fr": "Calme",
-   "note": 0.0,
-   "raisons": [
-    "entrée dans les tendances StockTwits"
-   ]
-  },
-  {
-   "t": "CRWD",
-   "nom": "CrowdStrike",
-   "ind": "Cybersécurité et réseaux",
-   "src": "univers",
-   "prix": 263.13,
-   "chg1d": 1.48,
-   "chg1m": 21.15,
-   "chg3m": 0.15,
-   "rsi": 60.3,
-   "tendance": "Golden Cross",
-   "signal_tech": "ACHAT",
-   "confluence": {
-    "achat": 3,
-    "vente": 1,
-    "verdict": "NEUTRE"
-   },
-   "valorisation": "Surévalué",
-   "canaux": {
-    "reddit": {
-     "mentions": 11,
-     "il_y_a_24h": 1,
-     "ratio_24h": 11.0,
-     "ratio_historique": null,
-     "rang": 34
-    },
-    "stocktwits": {
-     "rang": null,
-     "nouveau": false
-    },
-    "wikipedia": {
-     "chg7_pct": -28.7,
-     "ratio_8sem": 0.51,
-     "z": -0.59,
-     "moy7": 345
-    },
-    "youtube": {
-     "vues": null,
-     "ratio": null,
-     "titre": null
-    },
-    "inities": {
-     "achats": null,
-     "ventes": null
-    },
-    "ext": {
-     "gnews_n24": 30,
-     "gnews_n7": 100,
-     "gdelt_ratio": 22.67,
-     "bsky_n24": 14,
-     "short_pct": 48,
-     "short_moy_pct": 45,
-     "yahoo_tendance": true
-    }
-   },
-   "contexte": [
-    "tendance Yahoo Finance (US)"
-   ],
-   "thermo": 3,
-   "accel": [
-    "reddit",
-    "nouvelles"
-   ],
-   "precoce": false,
-   "precoce_type": null,
-   "chaud": false,
-   "vigilance": "calme",
-   "vigilance_fr": "Calme",
-   "note": 0.5,
-   "raisons": [
-    "mentions Reddit ×11,0",
-    "couverture médiatique ×22,67 (GDELT, 3 jours vs 18)"
+    "mentions Reddit ×5,7"
    ]
   },
   {
@@ -606,18 +333,18 @@
    "tendance": "Death Cross",
    "signal_tech": "PRUDENCE",
    "confluence": {
-    "achat": 3,
+    "achat": 4,
     "vente": 1,
-    "verdict": "NEUTRE"
+    "verdict": "ACHAT"
    },
    "valorisation": "Sous-évalué",
    "canaux": {
     "reddit": {
-     "mentions": 117,
-     "il_y_a_24h": 144,
-     "ratio_24h": 0.81,
-     "ratio_historique": 2.66,
-     "rang": 3
+     "mentions": 161,
+     "il_y_a_24h": 128,
+     "ratio_24h": 1.26,
+     "ratio_historique": 3.66,
+     "rang": 2
     },
     "stocktwits": {
      "rang": null,
@@ -639,30 +366,95 @@
      "ventes": null
     },
     "ext": {
-     "gnews_n24": 11,
+     "gnews_n24": 19,
      "gnews_n7": 100,
-     "gdelt_ratio": 17.94,
-     "hn_n7": 47,
-     "stw_pct_haussier": 73,
-     "short_pct": 25,
+     "hn_n7": 43,
+     "stw_pct_haussier": 67,
+     "short_pct": 27,
      "short_moy_pct": 32
     }
    },
    "contexte": [],
-   "thermo": 3,
+   "thermo": 4,
    "accel": [
-    "reddit",
-    "nouvelles"
+    "reddit"
    ],
    "precoce": false,
    "precoce_type": null,
    "chaud": true,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": 2.0,
+   "note": 2.5,
    "raisons": [
-    "mentions Reddit ×2,66",
-    "couverture médiatique ×17,94 (GDELT, 3 jours vs 18)"
+    "mentions Reddit ×3,66"
+   ]
+  },
+  {
+   "t": "PANW",
+   "nom": "Palo Alto Networks",
+   "ind": "Cybersécurité et réseaux",
+   "src": "univers",
+   "prix": 507.71,
+   "chg1d": 1.52,
+   "chg1m": 38.43,
+   "chg3m": 30.71,
+   "rsi": 73.3,
+   "tendance": "Golden Cross",
+   "signal_tech": "NEUTRE",
+   "confluence": {
+    "achat": 4,
+    "vente": 2,
+    "verdict": "ACHAT"
+   },
+   "valorisation": "Surévalué",
+   "canaux": {
+    "reddit": {
+     "mentions": 44,
+     "il_y_a_24h": 9,
+     "ratio_24h": 4.89,
+     "ratio_historique": null,
+     "rang": 8
+    },
+    "stocktwits": {
+     "rang": 10,
+     "nouveau": false
+    },
+    "wikipedia": {
+     "chg7_pct": -10.7,
+     "ratio_8sem": 0.75,
+     "z": -0.6,
+     "moy7": 462
+    },
+    "youtube": {
+     "vues": null,
+     "ratio": null,
+     "titre": null
+    },
+    "inities": {
+     "achats": null,
+     "ventes": null
+    },
+    "ext": {
+     "gnews_n24": 41,
+     "gnews_n7": 100,
+     "bsky_n24": 32,
+     "short_pct": 53,
+     "short_moy_pct": 54
+    }
+   },
+   "contexte": [],
+   "thermo": 4,
+   "accel": [
+    "reddit"
+   ],
+   "precoce": false,
+   "precoce_type": null,
+   "chaud": true,
+   "vigilance": "orange",
+   "vigilance_fr": "Vigilance orange",
+   "note": -1.5,
+   "raisons": [
+    "mentions Reddit ×4,89"
    ]
   },
   {
@@ -678,21 +470,21 @@
    "tendance": "Golden Cross",
    "signal_tech": "NEUTRE",
    "confluence": {
-    "achat": 2,
+    "achat": 3,
     "vente": 1,
     "verdict": "NEUTRE"
    },
    "valorisation": "N/D",
    "canaux": {
     "reddit": {
-     "mentions": null,
-     "il_y_a_24h": null,
-     "ratio_24h": null,
+     "mentions": 3,
+     "il_y_a_24h": 1,
+     "ratio_24h": 3.0,
      "ratio_historique": null,
-     "rang": null
+     "rang": 99
     },
     "stocktwits": {
-     "rang": null,
+     "rang": 4,
      "nouveau": false
     },
     "wikipedia": {
@@ -711,99 +503,27 @@
      "ventes": null
     },
     "ext": {
-     "gnews_n24": 16,
-     "gnews_n7": 38,
-     "short_pct": 64,
-     "short_moy_pct": 56,
-     "yahoo_tendance": true
+     "gnews_n24": 32,
+     "gnews_n7": 58,
+     "stw_pct_haussier": 81,
+     "short_pct": 54,
+     "short_moy_pct": 57
     }
    },
-   "contexte": [
-    "tendance Yahoo Finance (US)",
-    "ventes à découvert à 64 % du volume (moyenne 56 %)"
-   ],
-   "thermo": 3,
+   "contexte": [],
+   "thermo": 4,
    "accel": [
     "nouvelles"
    ],
    "precoce": false,
    "precoce_type": null,
-   "chaud": false,
-   "vigilance": "jaune",
-   "vigilance_fr": "Vigilance jaune",
-   "note": 1.0,
+   "chaud": true,
+   "vigilance": "orange",
+   "vigilance_fr": "Vigilance orange",
+   "note": -0.5,
    "raisons": [
-    "16 articles en 24 h (Google News)"
+    "32 articles en 24 h (Google News)"
    ]
-  },
-  {
-   "t": "TSM",
-   "nom": "TSMC",
-   "ind": "Semi-conducteurs",
-   "src": "univers",
-   "prix": 342.59,
-   "chg1d": -1.56,
-   "chg1m": -2.74,
-   "chg3m": -24.79,
-   "rsi": 45.3,
-   "tendance": "Death Cross",
-   "signal_tech": "PRUDENCE",
-   "confluence": {
-    "achat": 1,
-    "vente": 1,
-    "verdict": "NEUTRE"
-   },
-   "valorisation": "N/D",
-   "canaux": {
-    "reddit": {
-     "mentions": 1,
-     "il_y_a_24h": 3,
-     "ratio_24h": 0.33,
-     "ratio_historique": 0.5,
-     "rang": 148
-    },
-    "stocktwits": {
-     "rang": null,
-     "nouveau": false
-    },
-    "wikipedia": {
-     "chg7_pct": -2.7,
-     "ratio_8sem": 0.61,
-     "z": -0.71,
-     "moy7": 1390
-    },
-    "youtube": {
-     "vues": null,
-     "ratio": null,
-     "titre": null
-    },
-    "inities": {
-     "achats": null,
-     "ventes": null
-    },
-    "ext": {
-     "gnews_n24": 19,
-     "gnews_n7": 100,
-     "hn_n7": 2,
-     "bsky_n24": 5,
-     "stw_pct_haussier": 80,
-     "short_pct": 15,
-     "short_moy_pct": 25,
-     "yahoo_tendance": true
-    }
-   },
-   "contexte": [
-    "tendance Yahoo Finance (US)"
-   ],
-   "thermo": 3,
-   "accel": [],
-   "precoce": false,
-   "precoce_type": null,
-   "chaud": false,
-   "vigilance": "calme",
-   "vigilance_fr": "Calme",
-   "note": 0.0,
-   "raisons": []
   },
   {
    "t": "ZS",
@@ -818,7 +538,7 @@
    "tendance": "Golden Cross",
    "signal_tech": "ACHAT",
    "confluence": {
-    "achat": 2,
+    "achat": 3,
     "vente": 0,
     "verdict": "NEUTRE"
    },
@@ -832,8 +552,8 @@
      "rang": null
     },
     "stocktwits": {
-     "rang": null,
-     "nouveau": false
+     "rang": 30,
+     "nouveau": true
     },
     "wikipedia": {
      "chg7_pct": -42.2,
@@ -851,11 +571,85 @@
      "ventes": null
     },
     "ext": {
-     "gnews_n24": 15,
-     "gnews_n7": 45,
-     "bsky_n24": 3,
-     "short_pct": 41,
+     "gnews_n24": 34,
+     "gnews_n7": 65,
+     "bsky_n24": 4,
+     "stw_pct_haussier": 69,
+     "short_pct": 54,
      "short_moy_pct": 48,
+     "yahoo_tendance": true
+    }
+   },
+   "contexte": [
+    "tendance Yahoo Finance (US)"
+   ],
+   "thermo": 4,
+   "accel": [
+    "stocktwits",
+    "nouvelles"
+   ],
+   "precoce": false,
+   "precoce_type": null,
+   "chaud": true,
+   "vigilance": "jaune",
+   "vigilance_fr": "Vigilance jaune",
+   "note": 2.0,
+   "raisons": [
+    "entrée dans les tendances StockTwits",
+    "34 articles en 24 h (Google News)"
+   ]
+  },
+  {
+   "t": "NET",
+   "nom": "Cloudflare",
+   "ind": "Cybersécurité et réseaux",
+   "src": "univers",
+   "prix": 397.54,
+   "chg1d": 0.94,
+   "chg1m": 33.95,
+   "chg3m": 12.85,
+   "rsi": 63.5,
+   "tendance": "Golden Cross",
+   "signal_tech": "ACHAT",
+   "confluence": {
+    "achat": 4,
+    "vente": 0,
+    "verdict": "ACHAT"
+   },
+   "valorisation": "N/D",
+   "canaux": {
+    "reddit": {
+     "mentions": 8,
+     "il_y_a_24h": 3,
+     "ratio_24h": 2.67,
+     "ratio_historique": null,
+     "rang": 44
+    },
+    "stocktwits": {
+     "rang": null,
+     "nouveau": false
+    },
+    "wikipedia": {
+     "chg7_pct": -23.3,
+     "ratio_8sem": 0.67,
+     "z": -0.64,
+     "moy7": 1038
+    },
+    "youtube": {
+     "vues": null,
+     "ratio": null,
+     "titre": null
+    },
+    "inities": {
+     "achats": null,
+     "ventes": null
+    },
+    "ext": {
+     "gnews_n24": 21,
+     "gnews_n7": 100,
+     "hn_n7": 22,
+     "short_pct": 51,
+     "short_moy_pct": 49,
      "yahoo_tendance": true
     }
    },
@@ -867,10 +661,79 @@
    "precoce": false,
    "precoce_type": null,
    "chaud": false,
-   "vigilance": "jaune",
-   "vigilance_fr": "Vigilance jaune",
-   "note": 1.5,
+   "vigilance": "calme",
+   "vigilance_fr": "Calme",
+   "note": 2.5,
    "raisons": []
+  },
+  {
+   "t": "TSLA",
+   "nom": "Tesla",
+   "ind": "Automobile et robotique",
+   "src": "univers",
+   "prix": 384.24,
+   "chg1d": -0.41,
+   "chg1m": -3.94,
+   "chg3m": 8.9,
+   "rsi": 50.8,
+   "tendance": "Golden Cross",
+   "signal_tech": "ACHAT",
+   "confluence": {
+    "achat": 4,
+    "vente": 1,
+    "verdict": "ACHAT"
+   },
+   "valorisation": "Surévalué",
+   "canaux": {
+    "reddit": {
+     "mentions": 25,
+     "il_y_a_24h": 8,
+     "ratio_24h": 3.12,
+     "ratio_historique": 3.12,
+     "rang": 12
+    },
+    "stocktwits": {
+     "rang": null,
+     "nouveau": false
+    },
+    "wikipedia": {
+     "chg7_pct": 6.3,
+     "ratio_8sem": 0.73,
+     "z": -1.07,
+     "moy7": 2034
+    },
+    "youtube": {
+     "vues": null,
+     "ratio": null,
+     "titre": null
+    },
+    "inities": {
+     "achats": null,
+     "ventes": null
+    },
+    "ext": {
+     "gnews_n24": 30,
+     "gnews_n7": 100,
+     "hn_n7": 18,
+     "bsky_n24": 44,
+     "short_pct": 39,
+     "short_moy_pct": 43
+    }
+   },
+   "contexte": [],
+   "thermo": 3,
+   "accel": [
+    "reddit"
+   ],
+   "precoce": false,
+   "precoce_type": null,
+   "chaud": false,
+   "vigilance": "calme",
+   "vigilance_fr": "Calme",
+   "note": 1.0,
+   "raisons": [
+    "mentions Reddit ×3,12"
+   ]
   },
   {
    "t": "ADBE",
@@ -885,7 +748,7 @@
    "tendance": "Death Cross",
    "signal_tech": "PRUDENCE",
    "confluence": {
-    "achat": 2,
+    "achat": 3,
     "vente": 1,
     "verdict": "NEUTRE"
    },
@@ -918,11 +781,11 @@
      "ventes": null
     },
     "ext": {
-     "gnews_n24": 22,
+     "gnews_n24": 15,
      "gnews_n7": 100,
-     "bsky_n24": 3,
-     "short_pct": 30,
-     "short_moy_pct": 36
+     "bsky_n24": 2,
+     "short_pct": 35,
+     "short_moy_pct": 35
     }
    },
    "contexte": [],
@@ -933,7 +796,69 @@
    "chaud": false,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": 1.5,
+   "note": 2.0,
+   "raisons": []
+  },
+  {
+   "t": "AMD",
+   "nom": "Advanced Micro Dev.",
+   "ind": "Semi-conducteurs",
+   "src": "univers",
+   "prix": 476.95,
+   "chg1d": -1.48,
+   "chg1m": 12.35,
+   "chg3m": -21.5,
+   "rsi": 51.1,
+   "tendance": "Golden Cross",
+   "signal_tech": "ACHAT",
+   "confluence": {
+    "achat": 4,
+    "vente": 1,
+    "verdict": "ACHAT"
+   },
+   "valorisation": "Surévalué",
+   "canaux": {
+    "reddit": {
+     "mentions": 25,
+     "il_y_a_24h": 24,
+     "ratio_24h": 1.04,
+     "ratio_historique": 1.56,
+     "rang": 13
+    },
+    "stocktwits": {
+     "rang": null,
+     "nouveau": false
+    },
+    "wikipedia": {
+     "chg7_pct": -16.1,
+     "ratio_8sem": 0.26,
+     "z": -0.58,
+     "moy7": 948
+    },
+    "youtube": {
+     "vues": null,
+     "ratio": null,
+     "titre": null
+    },
+    "inities": {
+     "achats": null,
+     "ventes": null
+    },
+    "ext": {
+     "stw_pct_haussier": 67,
+     "short_pct": 53,
+     "short_moy_pct": 52
+    }
+   },
+   "contexte": [],
+   "thermo": 2,
+   "accel": [],
+   "precoce": false,
+   "precoce_type": null,
+   "chaud": false,
+   "vigilance": "calme",
+   "vigilance_fr": "Calme",
+   "note": 1.0,
    "raisons": []
   },
   {
@@ -949,18 +874,18 @@
    "tendance": "Golden Cross",
    "signal_tech": "ACHAT",
    "confluence": {
-    "achat": 3,
+    "achat": 4,
     "vente": 0,
-    "verdict": "NEUTRE"
+    "verdict": "ACHAT"
    },
    "valorisation": "Sous-évalué",
    "canaux": {
     "reddit": {
-     "mentions": 11,
-     "il_y_a_24h": 30,
-     "ratio_24h": 0.37,
-     "ratio_historique": 0.79,
-     "rang": 32
+     "mentions": 13,
+     "il_y_a_24h": 6,
+     "ratio_24h": 2.17,
+     "ratio_historique": 0.93,
+     "rang": 29
     },
     "stocktwits": {
      "rang": null,
@@ -982,24 +907,28 @@
      "ventes": null
     },
     "ext": {
-     "gnews_n24": 18,
+     "gnews_n24": 20,
      "gnews_n7": 100,
-     "hn_n7": 30,
+     "hn_n7": 27,
      "bsky_n24": 20,
-     "short_pct": 45,
-     "short_moy_pct": 40
+     "short_pct": 37,
+     "short_moy_pct": 41
     }
    },
    "contexte": [],
    "thermo": 2,
-   "accel": [],
+   "accel": [
+    "reddit"
+   ],
    "precoce": false,
    "precoce_type": null,
    "chaud": false,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": 3.0,
-   "raisons": []
+   "note": 3.5,
+   "raisons": [
+    "mentions Reddit ×2,17"
+   ]
   },
   {
    "t": "AVGO",
@@ -1014,18 +943,18 @@
    "tendance": "Death Cross",
    "signal_tech": "NEUTRE",
    "confluence": {
-    "achat": 3,
+    "achat": 4,
     "vente": 0,
-    "verdict": "NEUTRE"
+    "verdict": "ACHAT"
    },
    "valorisation": "Sous-évalué",
    "canaux": {
     "reddit": {
-     "mentions": 3,
-     "il_y_a_24h": 8,
-     "ratio_24h": 0.38,
-     "ratio_historique": 0.75,
-     "rang": 89
+     "mentions": 2,
+     "il_y_a_24h": 6,
+     "ratio_24h": 0.33,
+     "ratio_historique": 0.5,
+     "rang": 111
     },
     "stocktwits": {
      "rang": null,
@@ -1047,38 +976,36 @@
      "ventes": null
     },
     "ext": {
-     "gnews_n24": 21,
+     "gnews_n24": 31,
      "gnews_n7": 100,
-     "hn_n7": 1,
-     "bsky_n24": 16,
-     "stw_pct_haussier": 92,
-     "short_pct": 47,
-     "short_moy_pct": 41
+     "hn_n7": 2,
+     "bsky_n24": 20,
+     "stw_pct_haussier": 60,
+     "short_pct": 45,
+     "short_moy_pct": 42
     }
    },
-   "contexte": [
-    "92 % de messages haussiers sur StockTwits (euphorie)"
-   ],
+   "contexte": [],
    "thermo": 2,
    "accel": [],
    "precoce": false,
    "precoce_type": null,
    "chaud": false,
-   "vigilance": "jaune",
-   "vigilance_fr": "Vigilance jaune",
-   "note": 2.5,
+   "vigilance": "calme",
+   "vigilance_fr": "Calme",
+   "note": 3.0,
    "raisons": []
   },
   {
-   "t": "CRM",
-   "nom": "Salesforce",
-   "ind": "Logiciels et infonuagique",
+   "t": "CSCO",
+   "nom": "Cisco Systems",
+   "ind": "Cybersécurité et réseaux",
    "src": "univers",
-   "prix": 156.29,
-   "chg1d": 0.17,
-   "chg1m": -20.93,
-   "chg3m": -30.44,
-   "rsi": 27.5,
+   "prix": 134.95,
+   "chg1d": 2.08,
+   "chg1m": 39.07,
+   "chg3m": 26.68,
+   "rsi": 76.2,
    "tendance": "Golden Cross",
    "signal_tech": "NEUTRE",
    "confluence": {
@@ -1089,21 +1016,21 @@
    "valorisation": "Sous-évalué",
    "canaux": {
     "reddit": {
-     "mentions": null,
-     "il_y_a_24h": null,
-     "ratio_24h": null,
+     "mentions": 1,
+     "il_y_a_24h": 1,
+     "ratio_24h": 1.0,
      "ratio_historique": null,
-     "rang": null
+     "rang": 151
     },
     "stocktwits": {
      "rang": null,
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": -5.7,
-     "ratio_8sem": 1.2,
-     "z": 0.4,
-     "moy7": 3495
+     "chg7_pct": -7.1,
+     "ratio_8sem": 0.56,
+     "z": -1.07,
+     "moy7": 519
     },
     "youtube": {
      "vues": null,
@@ -1116,10 +1043,10 @@
     },
     "ext": {
      "gnews_n24": 23,
-     "gnews_n7": 100,
-     "hn_n7": 2,
-     "short_pct": 39,
-     "short_moy_pct": 39
+     "gnews_n7": 75,
+     "bsky_n24": 10,
+     "short_pct": 51,
+     "short_moy_pct": 42
     }
    },
    "contexte": [],
@@ -1128,46 +1055,46 @@
    "precoce": false,
    "precoce_type": null,
    "chaud": false,
-   "vigilance": "calme",
-   "vigilance_fr": "Calme",
+   "vigilance": "jaune",
+   "vigilance_fr": "Vigilance jaune",
    "note": 2.5,
    "raisons": []
   },
   {
-   "t": "NET",
-   "nom": "Cloudflare",
-   "ind": "Cybersécurité et réseaux",
+   "t": "DECK",
+   "nom": "Deckers Outdoor (HOKA)",
+   "ind": "Commerce de détail",
    "src": "univers",
-   "prix": 397.54,
-   "chg1d": 0.94,
-   "chg1m": 33.95,
-   "chg3m": 12.85,
-   "rsi": 63.5,
-   "tendance": "Golden Cross",
-   "signal_tech": "ACHAT",
+   "prix": 74.19,
+   "chg1d": -0.97,
+   "chg1m": -14.67,
+   "chg3m": -4.49,
+   "rsi": 40.1,
+   "tendance": "Death Cross",
+   "signal_tech": "PRUDENCE",
    "confluence": {
     "achat": 2,
-    "vente": 0,
+    "vente": 1,
     "verdict": "NEUTRE"
    },
    "valorisation": "N/D",
    "canaux": {
     "reddit": {
-     "mentions": 4,
-     "il_y_a_24h": 2,
-     "ratio_24h": 2.0,
+     "mentions": null,
+     "il_y_a_24h": null,
+     "ratio_24h": null,
      "ratio_historique": null,
-     "rang": 78
+     "rang": null
     },
     "stocktwits": {
-     "rang": null,
+     "rang": 23,
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": -23.3,
-     "ratio_8sem": 0.67,
-     "z": -0.64,
-     "moy7": 1038
+     "chg7_pct": -6.2,
+     "ratio_8sem": 1.04,
+     "z": 0.22,
+     "moy7": 228
     },
     "youtube": {
      "vues": null,
@@ -1179,26 +1106,24 @@
      "ventes": null
     },
     "ext": {
-     "gnews_n24": 11,
-     "gnews_n7": 100,
-     "hn_n7": 21,
-     "stw_pct_haussier": 64,
-     "short_pct": 55,
-     "short_moy_pct": 48,
-     "yahoo_tendance": true
+     "gnews_n24": 2,
+     "gnews_n7": 18,
+     "stw_pct_haussier": 94,
+     "short_pct": 43,
+     "short_moy_pct": 42
     }
    },
    "contexte": [
-    "tendance Yahoo Finance (US)"
+    "94 % de messages haussiers sur StockTwits (euphorie)"
    ],
    "thermo": 2,
    "accel": [],
    "precoce": false,
    "precoce_type": null,
    "chaud": false,
-   "vigilance": "calme",
-   "vigilance_fr": "Calme",
-   "note": 1.5,
+   "vigilance": "jaune",
+   "vigilance_fr": "Vigilance jaune",
+   "note": 0.5,
    "raisons": []
   },
   {
@@ -1214,7 +1139,7 @@
    "tendance": "Death Cross",
    "signal_tech": "PRUDENCE",
    "confluence": {
-    "achat": 2,
+    "achat": 3,
     "vente": 1,
     "verdict": "NEUTRE"
    },
@@ -1222,10 +1147,10 @@
    "canaux": {
     "reddit": {
      "mentions": 2,
-     "il_y_a_24h": 1,
-     "ratio_24h": 2.0,
+     "il_y_a_24h": 2,
+     "ratio_24h": 1.0,
      "ratio_historique": 2.0,
-     "rang": 110
+     "rang": 109
     },
     "stocktwits": {
      "rang": null,
@@ -1247,12 +1172,12 @@
      "ventes": null
     },
     "ext": {
-     "gnews_n24": 42,
+     "gnews_n24": 51,
      "gnews_n7": 100,
-     "hn_n7": 10,
-     "bsky_n24": 16,
-     "short_pct": 32,
-     "short_moy_pct": 36
+     "hn_n7": 11,
+     "bsky_n24": 19,
+     "short_pct": 25,
+     "short_moy_pct": 34
     }
    },
    "contexte": [],
@@ -1263,80 +1188,8 @@
    "chaud": false,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": 1.5,
+   "note": 2.0,
    "raisons": []
-  },
-  {
-   "t": "TSLA",
-   "nom": "Tesla",
-   "ind": "Automobile et robotique",
-   "src": "univers",
-   "prix": 384.24,
-   "chg1d": -0.41,
-   "chg1m": -3.94,
-   "chg3m": 8.9,
-   "rsi": 50.8,
-   "tendance": "Golden Cross",
-   "signal_tech": "ACHAT",
-   "confluence": {
-    "achat": 3,
-    "vente": 1,
-    "verdict": "NEUTRE"
-   },
-   "valorisation": "Surévalué",
-   "canaux": {
-    "reddit": {
-     "mentions": 12,
-     "il_y_a_24h": 4,
-     "ratio_24h": 3.0,
-     "ratio_historique": 1.5,
-     "rang": 22
-    },
-    "stocktwits": {
-     "rang": null,
-     "nouveau": false
-    },
-    "wikipedia": {
-     "chg7_pct": 6.3,
-     "ratio_8sem": 0.73,
-     "z": -1.07,
-     "moy7": 2034
-    },
-    "youtube": {
-     "vues": null,
-     "ratio": null,
-     "titre": null
-    },
-    "inities": {
-     "achats": null,
-     "ventes": null
-    },
-    "ext": {
-     "gnews_n24": 25,
-     "gnews_n7": 100,
-     "hn_n7": 15,
-     "bsky_n24": 26,
-     "stw_pct_haussier": 88,
-     "short_pct": 33,
-     "short_moy_pct": 43
-    }
-   },
-   "contexte": [
-    "88 % de messages haussiers sur StockTwits (euphorie)"
-   ],
-   "thermo": 2,
-   "accel": [
-    "reddit"
-   ],
-   "precoce": false,
-   "precoce_type": null,
-   "chaud": false,
-   "vigilance": "jaune",
-   "vigilance_fr": "Vigilance jaune",
-   "note": 0.5,
-   "raisons": [
-    "mentions Reddit ×3,0"
-   ]
   },
   {
    "t": "AEO",
@@ -1351,7 +1204,7 @@
    "tendance": "Golden Cross",
    "signal_tech": "NEUTRE",
    "confluence": {
-    "achat": 1,
+    "achat": 2,
     "vente": 1,
     "verdict": "NEUTRE"
    },
@@ -1393,7 +1246,7 @@
    "chaud": false,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": 0.5,
+   "note": 1.0,
    "raisons": []
   },
   {
@@ -1409,7 +1262,7 @@
    "tendance": "Death Cross",
    "signal_tech": "PRUDENCE",
    "confluence": {
-    "achat": 1,
+    "achat": 2,
     "vente": 1,
     "verdict": "NEUTRE"
    },
@@ -1420,7 +1273,7 @@
      "il_y_a_24h": 1,
      "ratio_24h": 1.0,
      "ratio_historique": null,
-     "rang": 167
+     "rang": 166
     },
     "stocktwits": {
      "rang": null,
@@ -1451,44 +1304,44 @@
    "chaud": false,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": 1.0,
+   "note": 1.5,
    "raisons": []
   },
   {
-   "t": "AMD",
-   "nom": "Advanced Micro Dev.",
+   "t": "ASML",
+   "nom": "ASML Holding",
    "ind": "Semi-conducteurs",
    "src": "univers",
-   "prix": 476.95,
-   "chg1d": -1.48,
-   "chg1m": 12.35,
-   "chg3m": -21.5,
-   "rsi": 51.1,
-   "tendance": "Golden Cross",
-   "signal_tech": "ACHAT",
+   "prix": 1375.28,
+   "chg1d": -1.91,
+   "chg1m": 3.73,
+   "chg3m": -24.93,
+   "rsi": 50.1,
+   "tendance": "Death Cross",
+   "signal_tech": "PRUDENCE",
    "confluence": {
-    "achat": 3,
+    "achat": 2,
     "vente": 1,
     "verdict": "NEUTRE"
    },
-   "valorisation": "Surévalué",
+   "valorisation": "N/D",
    "canaux": {
     "reddit": {
-     "mentions": 18,
-     "il_y_a_24h": 25,
-     "ratio_24h": 0.72,
-     "ratio_historique": 1.12,
-     "rang": 17
+     "mentions": 4,
+     "il_y_a_24h": 1,
+     "ratio_24h": 4.0,
+     "ratio_historique": 2.0,
+     "rang": 71
     },
     "stocktwits": {
      "rang": null,
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": -16.1,
-     "ratio_8sem": 0.26,
-     "z": -0.58,
-     "moy7": 948
+     "chg7_pct": 11.4,
+     "ratio_8sem": 0.9,
+     "z": -0.39,
+     "moy7": 129
     },
     "youtube": {
      "vues": null,
@@ -1525,18 +1378,18 @@
    "tendance": "Death Cross",
    "signal_tech": "PRUDENCE",
    "confluence": {
-    "achat": 2,
+    "achat": 3,
     "vente": 1,
     "verdict": "NEUTRE"
    },
    "valorisation": "Surévalué",
    "canaux": {
     "reddit": {
-     "mentions": 8,
-     "il_y_a_24h": 13,
-     "ratio_24h": 0.62,
-     "ratio_historique": 0.8,
-     "rang": 47
+     "mentions": 11,
+     "il_y_a_24h": 14,
+     "ratio_24h": 0.79,
+     "ratio_historique": 1.1,
+     "rang": 37
     },
     "stocktwits": {
      "rang": null,
@@ -1567,7 +1420,7 @@
    "chaud": false,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": -0.5,
+   "note": 0.0,
    "raisons": []
   },
   {
@@ -1583,7 +1436,7 @@
    "tendance": "Death Cross",
    "signal_tech": "VENTE",
    "confluence": {
-    "achat": 0,
+    "achat": 1,
     "vente": 2,
     "verdict": "NEUTRE"
    },
@@ -1625,7 +1478,7 @@
    "chaud": false,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": -1.0,
+   "note": -0.5,
    "raisons": []
   },
   {
@@ -1641,7 +1494,7 @@
    "tendance": "Golden Cross",
    "signal_tech": "NEUTRE",
    "confluence": {
-    "achat": 2,
+    "achat": 3,
     "vente": 1,
     "verdict": "NEUTRE"
    },
@@ -1683,27 +1536,27 @@
    "chaud": false,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": 1.0,
+   "note": 1.5,
    "raisons": []
   },
   {
-   "t": "DECK",
-   "nom": "Deckers Outdoor (HOKA)",
-   "ind": "Commerce de détail",
+   "t": "CRM",
+   "nom": "Salesforce",
+   "ind": "Logiciels et infonuagique",
    "src": "univers",
-   "prix": 74.19,
-   "chg1d": -0.97,
-   "chg1m": -14.67,
-   "chg3m": -4.49,
-   "rsi": 40.1,
-   "tendance": "Death Cross",
-   "signal_tech": "PRUDENCE",
+   "prix": 156.29,
+   "chg1d": 0.17,
+   "chg1m": -20.93,
+   "chg3m": -30.44,
+   "rsi": 27.5,
+   "tendance": "Golden Cross",
+   "signal_tech": "NEUTRE",
    "confluence": {
-    "achat": 1,
+    "achat": 4,
     "vente": 1,
-    "verdict": "NEUTRE"
+    "verdict": "ACHAT"
    },
-   "valorisation": "N/D",
+   "valorisation": "Sous-évalué",
    "canaux": {
     "reddit": {
      "mentions": null,
@@ -1717,10 +1570,10 @@
      "nouveau": false
     },
     "wikipedia": {
-     "chg7_pct": -6.2,
-     "ratio_8sem": 1.04,
-     "z": 0.22,
-     "moy7": 228
+     "chg7_pct": -5.7,
+     "ratio_8sem": 1.2,
+     "z": 0.4,
+     "moy7": 3495
     },
     "youtube": {
      "vues": null,
@@ -1731,7 +1584,13 @@
      "achats": null,
      "ventes": null
     },
-    "ext": {}
+    "ext": {
+     "gnews_n24": 11,
+     "gnews_n7": 100,
+     "hn_n7": 3,
+     "short_pct": 34,
+     "short_moy_pct": 38
+    }
    },
    "contexte": [],
    "thermo": 1,
@@ -1741,7 +1600,7 @@
    "chaud": false,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": 0.0,
+   "note": 3.0,
    "raisons": []
   },
   {
@@ -1749,15 +1608,15 @@
    "nom": "Dollarama (TSX)",
    "ind": "Commerce de détail",
    "src": "univers",
-   "prix": 223.71,
-   "chg1d": 0.43,
-   "chg1m": -0.48,
-   "chg3m": 21.06,
-   "rsi": 56.4,
+   "prix": 222.67,
+   "chg1d": -0.46,
+   "chg1m": -0.23,
+   "chg3m": 20.67,
+   "rsi": 54.4,
    "tendance": "Golden Cross",
    "signal_tech": "NEUTRE",
    "confluence": {
-    "achat": 1,
+    "achat": 2,
     "vente": 1,
     "verdict": "NEUTRE"
    },
@@ -1799,7 +1658,7 @@
    "chaud": false,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": 0.5,
+   "note": 1.0,
    "raisons": []
   },
   {
@@ -1815,7 +1674,7 @@
    "tendance": "Golden Cross",
    "signal_tech": "ACHAT",
    "confluence": {
-    "achat": 2,
+    "achat": 3,
     "vente": 0,
     "verdict": "NEUTRE"
    },
@@ -1857,6 +1716,64 @@
    "chaud": false,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
+   "note": 1.0,
+   "raisons": []
+  },
+  {
+   "t": "FTNT",
+   "nom": "Fortinet",
+   "ind": "Cybersécurité et réseaux",
+   "src": "univers",
+   "prix": 208.01,
+   "chg1d": 2.57,
+   "chg1m": 49.13,
+   "chg3m": 18.21,
+   "rsi": 75.3,
+   "tendance": "Golden Cross",
+   "signal_tech": "NEUTRE",
+   "confluence": {
+    "achat": 3,
+    "vente": 1,
+    "verdict": "NEUTRE"
+   },
+   "valorisation": "Surévalué",
+   "canaux": {
+    "reddit": {
+     "mentions": 1,
+     "il_y_a_24h": 1,
+     "ratio_24h": 1.0,
+     "ratio_historique": null,
+     "rang": 183
+    },
+    "stocktwits": {
+     "rang": null,
+     "nouveau": false
+    },
+    "wikipedia": {
+     "chg7_pct": -18.8,
+     "ratio_8sem": 0.59,
+     "z": -1.04,
+     "moy7": 155
+    },
+    "youtube": {
+     "vues": null,
+     "ratio": null,
+     "titre": null
+    },
+    "inities": {
+     "achats": null,
+     "ventes": null
+    },
+    "ext": {}
+   },
+   "contexte": [],
+   "thermo": 1,
+   "accel": [],
+   "precoce": false,
+   "precoce_type": null,
+   "chaud": false,
+   "vigilance": "jaune",
+   "vigilance_fr": "Vigilance jaune",
    "note": 0.5,
    "raisons": []
   },
@@ -1873,18 +1790,18 @@
    "tendance": "Death Cross",
    "signal_tech": "PRUDENCE",
    "confluence": {
-    "achat": 1,
+    "achat": 3,
     "vente": 2,
     "verdict": "NEUTRE"
    },
    "valorisation": "Surévalué",
    "canaux": {
     "reddit": {
-     "mentions": 4,
-     "il_y_a_24h": 6,
-     "ratio_24h": 0.67,
-     "ratio_historique": 1.33,
-     "rang": 74
+     "mentions": 5,
+     "il_y_a_24h": 4,
+     "ratio_24h": 1.25,
+     "ratio_historique": 1.67,
+     "rang": 58
     },
     "stocktwits": {
      "rang": null,
@@ -1915,7 +1832,7 @@
    "chaud": false,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": -1.5,
+   "note": -0.5,
    "raisons": []
   },
   {
@@ -1931,18 +1848,18 @@
    "tendance": "Death Cross",
    "signal_tech": "PRUDENCE",
    "confluence": {
-    "achat": 1,
+    "achat": 2,
     "vente": 1,
     "verdict": "NEUTRE"
    },
    "valorisation": "N/D",
    "canaux": {
     "reddit": {
-     "mentions": 1,
+     "mentions": 2,
      "il_y_a_24h": 1,
-     "ratio_24h": 1.0,
+     "ratio_24h": 2.0,
      "ratio_historique": null,
-     "rang": 187
+     "rang": 114
     },
     "stocktwits": {
      "rang": null,
@@ -1973,7 +1890,7 @@
    "chaud": false,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": 0.0,
+   "note": 0.5,
    "raisons": []
   },
   {
@@ -1989,7 +1906,7 @@
    "tendance": "Death Cross",
    "signal_tech": "PRUDENCE",
    "confluence": {
-    "achat": 1,
+    "achat": 2,
     "vente": 1,
     "verdict": "NEUTRE"
    },
@@ -2000,7 +1917,7 @@
      "il_y_a_24h": 2,
      "ratio_24h": 2.0,
      "ratio_historique": null,
-     "rang": 76
+     "rang": 72
     },
     "stocktwits": {
      "rang": null,
@@ -2031,7 +1948,7 @@
    "chaud": false,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": 0.0,
+   "note": 0.5,
    "raisons": []
   },
   {
@@ -2047,18 +1964,18 @@
    "tendance": "Death Cross",
    "signal_tech": "PRUDENCE",
    "confluence": {
-    "achat": 2,
+    "achat": 3,
     "vente": 1,
     "verdict": "NEUTRE"
    },
    "valorisation": "N/D",
    "canaux": {
     "reddit": {
-     "mentions": 13,
-     "il_y_a_24h": 14,
-     "ratio_24h": 0.93,
-     "ratio_historique": 1.0,
-     "rang": 21
+     "mentions": 5,
+     "il_y_a_24h": 15,
+     "ratio_24h": 0.33,
+     "ratio_historique": 0.38,
+     "rang": 69
     },
     "stocktwits": {
      "rang": null,
@@ -2089,7 +2006,7 @@
    "chaud": false,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": 0.5,
+   "note": 1.0,
    "raisons": []
   },
   {
@@ -2105,18 +2022,18 @@
    "tendance": "Golden Cross",
    "signal_tech": "ACHAT",
    "confluence": {
-    "achat": 2,
+    "achat": 3,
     "vente": 0,
     "verdict": "NEUTRE"
    },
    "valorisation": "N/D",
    "canaux": {
     "reddit": {
-     "mentions": null,
-     "il_y_a_24h": null,
-     "ratio_24h": null,
+     "mentions": 2,
+     "il_y_a_24h": 1,
+     "ratio_24h": 2.0,
      "ratio_historique": null,
-     "rang": null
+     "rang": 122
     },
     "stocktwits": {
      "rang": null,
@@ -2137,7 +2054,13 @@
      "achats": null,
      "ventes": null
     },
-    "ext": {}
+    "ext": {
+     "gnews_n24": 7,
+     "gnews_n7": 100,
+     "hn_n7": 7,
+     "short_pct": 65,
+     "short_moy_pct": 64
+    }
    },
    "contexte": [],
    "thermo": 1,
@@ -2147,7 +2070,7 @@
    "chaud": false,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": 1.5,
+   "note": 2.0,
    "raisons": []
   },
   {
@@ -2163,7 +2086,7 @@
    "tendance": "Golden Cross",
    "signal_tech": "ACHAT",
    "confluence": {
-    "achat": 2,
+    "achat": 3,
     "vente": 1,
     "verdict": "NEUTRE"
    },
@@ -2205,7 +2128,7 @@
    "chaud": false,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": 0.0,
+   "note": 0.5,
    "raisons": []
   },
   {
@@ -2221,7 +2144,7 @@
    "tendance": "Golden Cross",
    "signal_tech": "ACHAT",
    "confluence": {
-    "achat": 2,
+    "achat": 3,
     "vente": 0,
     "verdict": "NEUTRE"
    },
@@ -2263,7 +2186,65 @@
    "chaud": false,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": 1.5,
+   "note": 2.0,
+   "raisons": []
+  },
+  {
+   "t": "TSM",
+   "nom": "TSMC",
+   "ind": "Semi-conducteurs",
+   "src": "univers",
+   "prix": 342.59,
+   "chg1d": -1.56,
+   "chg1m": -2.74,
+   "chg3m": -24.79,
+   "rsi": 45.3,
+   "tendance": "Death Cross",
+   "signal_tech": "PRUDENCE",
+   "confluence": {
+    "achat": 2,
+    "vente": 1,
+    "verdict": "NEUTRE"
+   },
+   "valorisation": "N/D",
+   "canaux": {
+    "reddit": {
+     "mentions": 2,
+     "il_y_a_24h": 1,
+     "ratio_24h": 2.0,
+     "ratio_historique": 1.0,
+     "rang": 108
+    },
+    "stocktwits": {
+     "rang": null,
+     "nouveau": false
+    },
+    "wikipedia": {
+     "chg7_pct": -2.7,
+     "ratio_8sem": 0.61,
+     "z": -0.71,
+     "moy7": 1390
+    },
+    "youtube": {
+     "vues": null,
+     "ratio": null,
+     "titre": null
+    },
+    "inities": {
+     "achats": null,
+     "ventes": null
+    },
+    "ext": {}
+   },
+   "contexte": [],
+   "thermo": 1,
+   "accel": [],
+   "precoce": false,
+   "precoce_type": null,
+   "chaud": false,
+   "vigilance": "calme",
+   "vigilance_fr": "Calme",
+   "note": 0.5,
    "raisons": []
   },
   {
@@ -2279,7 +2260,7 @@
    "tendance": "Golden Cross",
    "signal_tech": "NEUTRE",
    "confluence": {
-    "achat": 1,
+    "achat": 2,
     "vente": 1,
     "verdict": "NEUTRE"
    },
@@ -2321,7 +2302,7 @@
    "chaud": false,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": 0.5,
+   "note": 1.0,
    "raisons": []
   },
   {
@@ -2337,7 +2318,7 @@
    "tendance": "Golden Cross",
    "signal_tech": "NEUTRE",
    "confluence": {
-    "achat": 1,
+    "achat": 2,
     "vente": 1,
     "verdict": "NEUTRE"
    },
@@ -2379,7 +2360,7 @@
    "chaud": false,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": 0.5,
+   "note": 1.0,
    "raisons": []
   },
   {
@@ -2395,18 +2376,18 @@
    "tendance": "Golden Cross",
    "signal_tech": "ACHAT",
    "confluence": {
-    "achat": 2,
+    "achat": 3,
     "vente": 0,
     "verdict": "NEUTRE"
    },
    "valorisation": "N/D",
    "canaux": {
     "reddit": {
-     "mentions": 2,
+     "mentions": 1,
      "il_y_a_24h": 1,
-     "ratio_24h": 2.0,
-     "ratio_historique": 2.0,
-     "rang": 108
+     "ratio_24h": 1.0,
+     "ratio_historique": 1.0,
+     "rang": 142
     },
     "stocktwits": {
      "rang": null,
@@ -2437,54 +2418,288 @@
    "chaud": false,
    "vigilance": "calme",
    "vigilance_fr": "Calme",
-   "note": 1.5,
+   "note": 2.0,
    "raisons": []
   }
  ],
  "fronts": [
   {
    "ind": "Cybersécurité et réseaux",
-   "n": 5,
+   "n": 4,
    "sur": 9,
-   "thermo_moy": 2.8,
+   "thermo_moy": 2.7,
    "tickers": [
-    "CSCO",
-    "FTNT",
+    "CRWD",
     "PANW",
-    "CRWD"
+    "S",
+    "ZS"
+   ]
+  },
+  {
+   "ind": "Plateformes Internet",
+   "n": 2,
+   "sur": 4,
+   "thermo_moy": 2.0,
+   "tickers": [
+    "GOOGL",
+    "AMZN"
    ]
   },
   {
    "ind": "Semi-conducteurs",
-   "n": 3,
+   "n": 2,
    "sur": 10,
-   "thermo_moy": 2.0,
+   "thermo_moy": 1.8,
    "tickers": [
     "MU",
-    "ASML",
     "NVDA"
    ]
   }
  ],
  "decouvertes": [
   {
-   "t": "AKAM",
-   "nom": "Akamai",
-   "mentions": 1,
+   "t": "MSTR",
+   "nom": "MicroStrategy",
+   "mentions": 5,
+   "il_y_a_24h": 5,
+   "ratio_24h": 1.0,
+   "rang_ape": 68,
+   "rang_st": 6,
+   "rang_yahoo": 3,
+   "region_yahoo": "CA",
+   "src": "decouverte",
+   "cap_musd": 27496,
+   "prix": 62.61,
+   "chg1d": -1.56,
+   "chg1m": -23.29,
+   "rsi": 38.0,
+   "tendance": "Death Cross",
+   "signal_tech": "PRUDENCE",
+   "thermo": 4,
+   "vigilance": "calme",
+   "vigilance_fr": "Calme",
+   "accel": [],
+   "raisons": [],
+   "contexte": [
+    "tendance Yahoo Finance (US)"
+   ],
+   "canaux": {
+    "reddit": {
+     "mentions": 5,
+     "il_y_a_24h": 5,
+     "ratio_24h": 1.0
+    },
+    "wikipedia": {
+     "ratio_8sem": 0.55,
+     "z": -0.49,
+     "moy7": 223
+    },
+    "ext": {
+     "gnews_n24": 4,
+     "gnews_n7": 25,
+     "gdelt_ratio": 1.07,
+     "bsky_n24": 3,
+     "stw_pct_haussier": 69,
+     "short_pct": 34,
+     "short_moy_pct": 29,
+     "yahoo_tendance": true
+    }
+   },
+   "precoce": false,
+   "chaud": true,
+   "spark": [
+    164.43,
+    164.55,
+    153.37,
+    151.47,
+    154.34,
+    152.68,
+    152.18,
+    143.24,
+    151.29,
+    136.83,
+    136.02,
+    142.72,
+    153.48,
+    145.8,
+    146.01,
+    139.82,
+    141.4,
+    145.16,
+    141.62,
+    130.51,
+    130.76,
+    135.63,
+    142.54,
+    129.3,
+    128.93,
+    125.59,
+    121.07,
+    122.35,
+    114.41,
+    111.62,
+    103.03,
+    96.5,
+    90.32,
+    86.13,
+    77.8,
+    84.4,
+    77.55,
+    79.96,
+    81.62,
+    79.55,
+    85.39,
+    83.97,
+    70.96,
+    64.4,
+    65.07,
+    64.4,
+    70.1,
+    64.33,
+    60.16,
+    59.05,
+    56.76,
+    53.63,
+    58.8,
+    59.15,
+    57.98,
+    61.51,
+    61.41,
+    65.9,
+    63.6,
+    62.61
+   ]
+  },
+  {
+   "t": "COIN",
+   "nom": "Coinbase Global Inc",
+   "mentions": null,
    "il_y_a_24h": null,
    "ratio_24h": null,
-   "rang_ape": 164,
-   "rang_st": 8,
-   "rang_yahoo": 14,
-   "region_yahoo": "US",
+   "rang_ape": null,
+   "rang_st": 5,
+   "rang_yahoo": 12,
+   "region_yahoo": "CA",
    "src": "decouverte",
-   "cap_musd": 17596,
-   "prix": 122.0,
-   "chg1d": 4.02,
-   "chg1m": 34.63,
-   "rsi": 70.9,
+   "cap_musd": 24702,
+   "prix": 96.4,
+   "chg1d": -1.71,
+   "chg1m": -9.94,
+   "rsi": 42.0,
    "tendance": "Death Cross",
-   "signal_tech": "NEUTRE",
+   "signal_tech": "PRUDENCE",
+   "thermo": 5,
+   "vigilance": "jaune",
+   "vigilance_fr": "Vigilance jaune",
+   "accel": [],
+   "raisons": [],
+   "contexte": [
+    "tendance Yahoo Finance (US)",
+    "91 % de messages haussiers sur StockTwits (euphorie)"
+   ],
+   "canaux": {
+    "reddit": {
+     "mentions": null,
+     "il_y_a_24h": null,
+     "ratio_24h": null
+    },
+    "wikipedia": {
+     "ratio_8sem": 0.67,
+     "z": -0.52,
+     "moy7": 362
+    },
+    "ext": {
+     "gnews_n24": 12,
+     "gnews_n7": 100,
+     "stw_pct_haussier": 91,
+     "short_pct": 40,
+     "short_moy_pct": 44,
+     "yahoo_tendance": true
+    }
+   },
+   "precoce": false,
+   "chaud": true,
+   "spark": [
+    188.22,
+    185.74,
+    178.45,
+    172.0,
+    179.39,
+    180.39,
+    181.79,
+    172.89,
+    183.81,
+    173.16,
+    168.45,
+    170.85,
+    177.08,
+    169.09,
+    164.45,
+    159.6,
+    161.09,
+    162.32,
+    160.59,
+    143.54,
+    137.83,
+    145.45,
+    151.5,
+    136.82,
+    134.76,
+    136.1,
+    132.13,
+    136.27,
+    130.67,
+    127.65,
+    119.84,
+    115.02,
+    110.51,
+    108.87,
+    101.97,
+    108.78,
+    102.35,
+    103.72,
+    107.04,
+    103.91,
+    109.59,
+    108.1,
+    97.38,
+    91.32,
+    98.55,
+    98.67,
+    107.39,
+    100.59,
+    97.53,
+    94.69,
+    90.3,
+    86.57,
+    92.87,
+    93.67,
+    96.83,
+    97.08,
+    98.23,
+    101.72,
+    98.08,
+    96.4
+   ]
+  },
+  {
+   "t": "BMNR",
+   "nom": "BitMine Immersion Technologies Inc",
+   "mentions": null,
+   "il_y_a_24h": null,
+   "ratio_24h": null,
+   "rang_ape": null,
+   "rang_st": 12,
+   "rang_yahoo": 9,
+   "region_yahoo": "CA",
+   "src": "decouverte",
+   "cap_musd": 7862,
+   "prix": 12.75,
+   "chg1d": -4.06,
+   "chg1m": -8.06,
+   "rsi": 43.9,
+   "tendance": "Death Cross",
+   "signal_tech": "PRUDENCE",
    "thermo": 4,
    "vigilance": "jaune",
    "vigilance_fr": "Vigilance jaune",
@@ -2492,555 +2707,8 @@
    "raisons": [],
    "contexte": [
     "tendance Yahoo Finance (US)",
-    "93 % de messages haussiers sur StockTwits (euphorie)"
-   ],
-   "canaux": {
-    "reddit": {
-     "mentions": 1,
-     "il_y_a_24h": null,
-     "ratio_24h": null
-    },
-    "wikipedia": {
-     "ratio_8sem": 0.68,
-     "z": -1.62,
-     "moy7": 271
-    },
-    "ext": {
-     "gnews_n24": 12,
-     "gnews_n7": 37,
-     "hn_n7": 1,
-     "bsky_n24": 1,
-     "stw_pct_haussier": 93,
-     "short_pct": 62,
-     "short_moy_pct": 59,
-     "yahoo_tendance": true
-    }
-   },
-   "precoce": false,
-   "chaud": true,
-   "spark": [
-    107.99,
-    108.62,
-    104.61,
-    100.9,
-    106.95,
-    101.65,
-    99.93,
-    91.71,
-    92.32,
-    87.81,
-    87.25,
-    89.63,
-    90.27,
-    91.13,
-    93.53,
-    98.5,
-    99.59,
-    98.1,
-    99.38,
-    92.72,
-    86.69,
-    86.53,
-    85.93,
-    77.84,
-    83.09,
-    80.29,
-    83.71,
-    86.68,
-    86.56,
-    85.4,
-    84.15,
-    84.64,
-    91.7,
-    91.71,
-    85.11,
-    89.22,
-    89.32,
-    88.66,
-    90.62,
-    94.1,
-    96.5,
-    94.97,
-    101.44,
-    108.82,
-    107.22,
-    113.62,
-    113.8,
-    107.94,
-    109.33,
-    108.72,
-    108.93,
-    110.35,
-    112.42,
-    119.17,
-    119.34,
-    118.58,
-    117.48,
-    118.59,
-    117.29,
-    122.0
-   ]
-  },
-  {
-   "t": "USAR",
-   "nom": "USA Rare Earth",
-   "mentions": 15,
-   "il_y_a_24h": 14,
-   "ratio_24h": 1.07,
-   "rang_ape": 20,
-   "rang_st": 4,
-   "src": "decouverte",
-   "cap_musd": 2717,
-   "prix": 7.24,
-   "chg1d": 5.0,
-   "chg1m": 7.98,
-   "rsi": 55.8,
-   "tendance": "Death Cross",
-   "signal_tech": "PRUDENCE",
-   "thermo": 4,
-   "vigilance": "jaune",
-   "vigilance_fr": "Vigilance jaune",
-   "accel": [
-    "wikipedia"
-   ],
-   "raisons": [
-    "pages Wikipédia ×2,12 vs 8 semaines"
-   ],
-   "contexte": [
     "100 % de messages haussiers sur StockTwits (euphorie)"
    ],
-   "canaux": {
-    "reddit": {
-     "mentions": 15,
-     "il_y_a_24h": 14,
-     "ratio_24h": 1.07
-    },
-    "wikipedia": {
-     "ratio_8sem": 2.12,
-     "z": 1.98,
-     "moy7": 123
-    },
-    "ext": {
-     "gnews_n24": 16,
-     "gnews_n7": 100,
-     "stw_pct_haussier": 100,
-     "short_pct": 59,
-     "short_moy_pct": 51
-    }
-   },
-   "precoce": false,
-   "chaud": true,
-   "spark": [
-    13.65,
-    13.74,
-    13.23,
-    12.63,
-    12.56,
-    11.82,
-    11.28,
-    10.32,
-    11.09,
-    10.54,
-    10.09,
-    10.06,
-    10.23,
-    9.63,
-    9.33,
-    8.91,
-    10.4,
-    10.48,
-    10.52,
-    9.62,
-    8.85,
-    8.71,
-    8.2,
-    7.42,
-    8.23,
-    8.76,
-    7.92,
-    8.27,
-    8.07,
-    8.16,
-    7.13,
-    6.64,
-    6.56,
-    6.87,
-    6.27,
-    7.02,
-    6.68,
-    6.59,
-    6.7,
-    6.75,
-    7.29,
-    8.14,
-    8.0,
-    7.51,
-    6.7,
-    6.38,
-    7.07,
-    6.51,
-    6.38,
-    5.41,
-    4.69,
-    4.46,
-    4.95,
-    5.09,
-    5.2,
-    5.58,
-    5.82,
-    6.09,
-    6.89,
-    7.24
-   ]
-  },
-  {
-   "t": "CCL",
-   "nom": "Carnival Corp",
-   "mentions": null,
-   "il_y_a_24h": null,
-   "ratio_24h": null,
-   "rang_ape": null,
-   "rang_st": 1,
-   "src": "decouverte",
-   "cap_musd": 39850,
-   "prix": 29.85,
-   "chg1d": -0.23,
-   "chg1m": 6.04,
-   "rsi": 53.1,
-   "tendance": "Golden Cross",
-   "signal_tech": "ACHAT",
-   "thermo": 4,
-   "vigilance": "calme",
-   "vigilance_fr": "Calme",
-   "accel": [
-    "nouvelles"
-   ],
-   "raisons": [
-    "couverture médiatique ×27,57 (GDELT, 3 jours vs 18)"
-   ],
-   "contexte": [],
-   "canaux": {
-    "reddit": {
-     "mentions": null,
-     "il_y_a_24h": null,
-     "ratio_24h": null
-    },
-    "wikipedia": {
-     "ratio_8sem": 1.05,
-     "z": 0.35,
-     "moy7": 333
-    },
-    "ext": {
-     "gnews_n24": 36,
-     "gnews_n7": 100,
-     "gdelt_ratio": 27.57,
-     "bsky_n24": 3,
-     "short_pct": 51,
-     "short_moy_pct": 50
-    }
-   },
-   "precoce": false,
-   "chaud": true,
-   "spark": [
-    25.43,
-    26.45,
-    26.02,
-    26.0,
-    26.22,
-    26.35,
-    26.59,
-    25.84,
-    26.33,
-    25.77,
-    26.32,
-    26.92,
-    27.16,
-    26.94,
-    25.98,
-    26.72,
-    27.6,
-    27.92,
-    28.69,
-    28.68,
-    29.9,
-    29.05,
-    31.16,
-    29.44,
-    29.58,
-    30.81,
-    30.74,
-    30.68,
-    29.34,
-    29.23,
-    29.03,
-    28.16,
-    28.97,
-    27.57,
-    26.59,
-    27.91,
-    28.4,
-    28.0,
-    28.15,
-    28.64,
-    29.88,
-    29.2,
-    29.4,
-    29.02,
-    28.42,
-    29.01,
-    29.8,
-    29.11,
-    29.46,
-    28.42,
-    28.31,
-    28.68,
-    29.34,
-    31.25,
-    31.09,
-    30.54,
-    30.4,
-    30.51,
-    29.92,
-    29.85
-   ]
-  },
-  {
-   "t": "NCLH",
-   "nom": "Norwegian Cruise Line Holdings Ltd",
-   "mentions": null,
-   "il_y_a_24h": null,
-   "ratio_24h": null,
-   "rang_ape": null,
-   "rang_st": 3,
-   "src": "decouverte",
-   "cap_musd": 8088,
-   "prix": 17.61,
-   "chg1d": -1.62,
-   "chg1m": 3.77,
-   "rsi": 45.4,
-   "tendance": "Death Cross",
-   "signal_tech": "VENTE",
-   "thermo": 3,
-   "vigilance": "calme",
-   "vigilance_fr": "Calme",
-   "accel": [],
-   "raisons": [],
-   "contexte": [],
-   "canaux": {
-    "reddit": {
-     "mentions": null,
-     "il_y_a_24h": null,
-     "ratio_24h": null
-    },
-    "wikipedia": {
-     "ratio_8sem": 1.05,
-     "z": 0.22,
-     "moy7": 79
-    },
-    "ext": {
-     "gnews_n24": 11,
-     "gnews_n7": 72,
-     "bsky_n24": 4,
-     "stw_pct_haussier": 80,
-     "short_pct": 66,
-     "short_moy_pct": 63
-    }
-   },
-   "precoce": false,
-   "chaud": false,
-   "spark": [
-    14.87,
-    15.51,
-    15.05,
-    15.49,
-    15.57,
-    15.35,
-    15.32,
-    14.87,
-    15.39,
-    15.05,
-    15.24,
-    15.65,
-    15.59,
-    15.54,
-    15.1,
-    15.25,
-    15.75,
-    16.06,
-    18.22,
-    17.57,
-    17.94,
-    17.42,
-    18.6,
-    17.76,
-    17.92,
-    18.43,
-    18.51,
-    18.82,
-    18.06,
-    17.96,
-    17.9,
-    17.61,
-    17.99,
-    17.07,
-    15.99,
-    16.99,
-    17.1,
-    17.0,
-    16.97,
-    17.52,
-    19.05,
-    19.15,
-    19.14,
-    18.64,
-    18.24,
-    18.15,
-    19.07,
-    18.74,
-    19.09,
-    18.19,
-    17.75,
-    17.87,
-    18.24,
-    19.51,
-    19.24,
-    18.4,
-    18.48,
-    18.45,
-    17.9,
-    17.61
-   ]
-  },
-  {
-   "t": "RCL",
-   "nom": "Royal Caribbean",
-   "mentions": 1,
-   "il_y_a_24h": 1,
-   "ratio_24h": 1.0,
-   "rang_ape": 200,
-   "rang_st": 5,
-   "src": "decouverte",
-   "cap_musd": 81145,
-   "prix": 303.38,
-   "chg1d": 0.35,
-   "chg1m": -3.33,
-   "rsi": 44.0,
-   "tendance": "Golden Cross",
-   "signal_tech": "NEUTRE",
-   "thermo": 4,
-   "vigilance": "calme",
-   "vigilance_fr": "Calme",
-   "accel": [],
-   "raisons": [],
-   "contexte": [
-    "ventes à découvert à 67 % du volume (moyenne 54 %)"
-   ],
-   "canaux": {
-    "reddit": {
-     "mentions": 1,
-     "il_y_a_24h": 1,
-     "ratio_24h": 1.0
-    },
-    "wikipedia": {
-     "ratio_8sem": 1.06,
-     "z": 0.52,
-     "moy7": 361
-    },
-    "ext": {
-     "gnews_n24": 26,
-     "gnews_n7": 100,
-     "bsky_n24": 3,
-     "short_pct": 67,
-     "short_moy_pct": 54
-    }
-   },
-   "precoce": false,
-   "chaud": true,
-   "spark": [
-    273.7,
-    287.38,
-    280.95,
-    280.05,
-    280.89,
-    279.31,
-    280.15,
-    272.98,
-    278.65,
-    276.33,
-    280.6,
-    286.42,
-    287.05,
-    284.74,
-    275.14,
-    279.24,
-    294.49,
-    296.85,
-    309.04,
-    305.69,
-    319.51,
-    311.65,
-    331.54,
-    321.17,
-    325.57,
-    335.35,
-    338.2,
-    333.56,
-    320.43,
-    321.7,
-    316.28,
-    305.9,
-    319.1,
-    301.68,
-    295.04,
-    305.65,
-    316.73,
-    312.59,
-    313.82,
-    319.38,
-    329.6,
-    329.05,
-    331.49,
-    328.02,
-    323.19,
-    328.28,
-    334.7,
-    324.89,
-    329.34,
-    314.47,
-    307.97,
-    304.69,
-    305.59,
-    323.65,
-    316.57,
-    307.31,
-    308.11,
-    309.44,
-    302.33,
-    303.38
-   ]
-  },
-  {
-   "t": "SHAZ",
-   "nom": "SharonAI Holdings Inc. - Ordinary Shares - Class A",
-   "mentions": null,
-   "il_y_a_24h": null,
-   "ratio_24h": null,
-   "rang_ape": null,
-   "rang_st": 6,
-   "src": "decouverte",
-   "cap_musd": 1174,
-   "prix": 30.51,
-   "chg1d": -3.36,
-   "chg1m": 76.56,
-   "rsi": 57.3,
-   "tendance": "Death Cross",
-   "signal_tech": "PRUDENCE",
-   "thermo": 2,
-   "vigilance": "jaune",
-   "vigilance_fr": "Vigilance jaune",
-   "accel": [],
-   "raisons": [],
-   "contexte": [],
    "canaux": {
     "reddit": {
      "mentions": null,
@@ -3053,103 +2721,439 @@
      "moy7": null
     },
     "ext": {
-     "bsky_n24": 3,
-     "stw_pct_haussier": 79,
-     "short_pct": 61,
-     "short_moy_pct": 56
+     "gnews_n24": 9,
+     "gnews_n7": 100,
+     "bsky_n24": 2,
+     "stw_pct_haussier": 100,
+     "short_pct": 34,
+     "short_moy_pct": 37,
+     "yahoo_tendance": true
+    }
+   },
+   "precoce": false,
+   "chaud": true,
+   "spark": [
+    26.77,
+    26.18,
+    24.64,
+    24.02,
+    24.01,
+    23.81,
+    23.47,
+    22.23,
+    23.34,
+    21.64,
+    21.55,
+    22.8,
+    23.94,
+    22.48,
+    22.38,
+    20.93,
+    21.6,
+    22.03,
+    21.64,
+    20.16,
+    19.52,
+    20.51,
+    21.71,
+    18.98,
+    18.74,
+    18.59,
+    18.06,
+    19.22,
+    18.43,
+    17.57,
+    16.25,
+    15.85,
+    15.46,
+    15.06,
+    12.97,
+    14.41,
+    13.17,
+    13.43,
+    13.87,
+    13.45,
+    14.2,
+    14.03,
+    13.16,
+    12.26,
+    11.83,
+    11.65,
+    12.5,
+    11.65,
+    11.31,
+    11.31,
+    10.86,
+    10.66,
+    12.51,
+    12.67,
+    12.73,
+    12.73,
+    13.25,
+    13.7,
+    13.29,
+    12.75
+   ]
+  },
+  {
+   "t": "IREN",
+   "nom": "Iris Energy",
+   "mentions": 8,
+   "il_y_a_24h": 5,
+   "ratio_24h": 1.6,
+   "rang_ape": 46,
+   "rang_st": 7,
+   "src": "decouverte",
+   "cap_musd": 5534,
+   "prix": 14.12,
+   "chg1d": 1.07,
+   "chg1m": 3.75,
+   "rsi": 46.6,
+   "tendance": "Death Cross",
+   "signal_tech": "PRUDENCE",
+   "thermo": 2,
+   "vigilance": "jaune",
+   "vigilance_fr": "Vigilance jaune",
+   "accel": [],
+   "raisons": [],
+   "contexte": [
+    "100 % de messages haussiers sur StockTwits (euphorie)"
+   ],
+   "canaux": {
+    "reddit": {
+     "mentions": 8,
+     "il_y_a_24h": 5,
+     "ratio_24h": 1.6
+    },
+    "wikipedia": {
+     "ratio_8sem": 0.68,
+     "z": -0.66,
+     "moy7": 155
+    },
+    "ext": {
+     "gnews_n24": 1,
+     "gnews_n7": 13,
+     "bsky_n24": 8,
+     "stw_pct_haussier": 100,
+     "short_pct": 29,
+     "short_moy_pct": 30
     }
    },
    "precoce": false,
    "chaud": false,
    "spark": [
-    47.7,
-    48.12,
-    45.12,
-    39.05,
-    37.93,
-    35.69,
-    34.71,
-    31.0,
-    31.03,
-    26.59,
-    27.04,
-    26.97,
-    28.0,
-    23.59,
-    22.97,
-    23.5,
-    25.75,
-    28.47,
-    26.17,
-    22.68,
-    20.75,
-    23.79,
-    24.42,
-    19.56,
-    21.81,
-    23.93,
-    23.32,
-    26.42,
-    24.29,
-    22.56,
-    20.13,
-    22.59,
-    21.99,
-    20.54,
-    16.83,
-    19.41,
-    16.76,
-    16.71,
-    17.28,
-    21.62,
-    25.99,
-    27.12,
-    26.7,
-    23.07,
-    21.57,
-    21.97,
+    40.48,
+    41.28,
+    38.69,
+    35.71,
+    35.19,
+    34.8,
+    34.8,
+    30.56,
+    30.39,
+    26.99,
+    27.73,
+    26.62,
+    27.84,
+    25.51,
+    24.91,
+    25.43,
+    27.44,
+    28.84,
+    26.25,
     23.95,
-    25.77,
-    25.16,
-    22.61,
-    24.01,
-    27.97,
-    31.3,
-    31.3,
-    31.69,
-    29.15,
-    31.09,
-    31.73,
-    31.57,
-    30.51
+    22.02,
+    24.46,
+    21.71,
+    18.03,
+    21.64,
+    21.41,
+    19.73,
+    20.84,
+    19.48,
+    18.17,
+    16.39,
+    15.81,
+    15.24,
+    14.41,
+    11.82,
+    14.64,
+    12.95,
+    12.85,
+    13.61,
+    14.89,
+    15.78,
+    16.26,
+    16.3,
+    14.48,
+    13.27,
+    13.35,
+    14.29,
+    13.74,
+    12.06,
+    11.54,
+    11.84,
+    12.29,
+    13.19,
+    14.18,
+    13.5,
+    12.34,
+    12.65,
+    13.74,
+    13.97,
+    14.12
+   ]
+  },
+  {
+   "t": "BB",
+   "nom": "BlackBerry",
+   "mentions": 24,
+   "il_y_a_24h": 1,
+   "ratio_24h": 24.0,
+   "rang_ape": 15,
+   "rang_st": null,
+   "rang_yahoo": 2,
+   "region_yahoo": "CA",
+   "src": "decouverte",
+   "cap_musd": 8445,
+   "prix": 12.95,
+   "chg1d": -0.69,
+   "chg1m": 43.09,
+   "rsi": 70.6,
+   "tendance": "Golden Cross",
+   "signal_tech": "NEUTRE",
+   "thermo": 4,
+   "vigilance": "jaune",
+   "vigilance_fr": "Vigilance jaune",
+   "accel": [
+    "reddit"
+   ],
+   "raisons": [
+    "mentions Reddit ×24,0"
+   ],
+   "contexte": [
+    "tendance Yahoo Finance (US)",
+    "90 % de messages haussiers sur StockTwits (euphorie)"
+   ],
+   "canaux": {
+    "reddit": {
+     "mentions": 24,
+     "il_y_a_24h": 1,
+     "ratio_24h": 24.0
+    },
+    "wikipedia": {
+     "ratio_8sem": null,
+     "z": null,
+     "moy7": null
+    },
+    "ext": {
+     "gnews_n24": 48,
+     "gnews_n7": 100,
+     "stw_pct_haussier": 90,
+     "short_pct": 58,
+     "short_moy_pct": 38,
+     "yahoo_tendance": true
+    }
+   },
+   "precoce": false,
+   "chaud": true,
+   "spark": [
+    9.08,
+    9.58,
+    8.77,
+    8.63,
+    8.91,
+    8.45,
+    8.47,
+    8.23,
+    8.7,
+    8.06,
+    8.16,
+    8.87,
+    9.41,
+    8.59,
+    8.92,
+    9.19,
+    9.55,
+    9.4,
+    9.19,
+    8.42,
+    8.02,
+    8.19,
+    8.76,
+    8.37,
+    8.74,
+    9.22,
+    9.14,
+    9.4,
+    9.12,
+    8.9,
+    8.77,
+    8.16,
+    8.56,
+    8.32,
+    7.77,
+    8.37,
+    8.41,
+    8.5,
+    9.05,
+    9.55,
+    10.04,
+    10.63,
+    10.83,
+    10.72,
+    10.24,
+    11.12,
+    10.72,
+    10.59,
+    10.55,
+    10.66,
+    11.16,
+    11.44,
+    11.71,
+    12.72,
+    13.39,
+    13.09,
+    13.15,
+    13.06,
+    13.04,
+    12.95
+   ]
+  },
+  {
+   "t": "BB.TO",
+   "nom": "BLACKBERRY LIMITED",
+   "mentions": null,
+   "il_y_a_24h": null,
+   "ratio_24h": null,
+   "rang_ape": null,
+   "rang_st": null,
+   "rang_yahoo": 4,
+   "region_yahoo": "CA",
+   "src": "decouverte",
+   "cap_musd": 12200,
+   "prix": 20.89,
+   "chg1d": 11.71,
+   "chg1m": 62.69,
+   "rsi": 79.5,
+   "tendance": "Golden Cross",
+   "signal_tech": "NEUTRE",
+   "thermo": 4,
+   "vigilance": "jaune",
+   "vigilance_fr": "Vigilance jaune",
+   "accel": [],
+   "raisons": [],
+   "contexte": [
+    "tendance Yahoo Finance (CA)"
+   ],
+   "canaux": {
+    "reddit": {
+     "mentions": null,
+     "il_y_a_24h": null,
+     "ratio_24h": null
+    },
+    "wikipedia": {
+     "ratio_8sem": 0.89,
+     "z": -0.82,
+     "moy7": 673
+    },
+    "ext": {
+     "gnews_n24": 48,
+     "gnews_n7": 100,
+     "yahoo_tendance": true
+    }
+   },
+   "precoce": false,
+   "chaud": true,
+   "spark": [
+    12.94,
+    13.65,
+    12.51,
+    12.27,
+    12.71,
+    12.09,
+    11.71,
+    12.36,
+    11.41,
+    11.54,
+    12.45,
+    13.22,
+    12.02,
+    12.46,
+    12.89,
+    13.39,
+    13.15,
+    12.85,
+    11.75,
+    11.22,
+    11.48,
+    12.21,
+    11.76,
+    12.33,
+    12.99,
+    12.96,
+    13.4,
+    13.01,
+    12.69,
+    12.55,
+    11.63,
+    12.25,
+    11.94,
+    11.1,
+    12.03,
+    12.04,
+    12.07,
+    12.25,
+    12.84,
+    13.63,
+    14.31,
+    15.16,
+    15.42,
+    15.24,
+    14.6,
+    15.85,
+    15.32,
+    15.29,
+    15.15,
+    15.39,
+    16.13,
+    16.57,
+    16.93,
+    18.4,
+    19.27,
+    18.78,
+    18.92,
+    18.78,
+    18.7,
+    20.89
    ]
   }
  ],
  "crypto_tendance": [
+  {
+   "symbole": "BTC",
+   "nom": "Bitcoin",
+   "rang_capitalisation": 1
+  },
+  {
+   "symbole": "STRK",
+   "nom": "Starknet",
+   "rang_capitalisation": 87
+  },
+  {
+   "symbole": "MAGMA",
+   "nom": "Magma Finance",
+   "rang_capitalisation": 80
+  },
   {
    "symbole": "TAO",
    "nom": "Bittensor",
    "rang_capitalisation": 40
   },
   {
-   "symbole": "MAGMA",
-   "nom": "Magma Finance",
-   "rang_capitalisation": 72
-  },
-  {
-   "symbole": "ZEC",
-   "nom": "Zcash",
-   "rang_capitalisation": 10
-  },
-  {
-   "symbole": "STRK",
-   "nom": "Starknet",
-   "rang_capitalisation": 90
-  },
-  {
-   "symbole": "NEAR",
-   "nom": "NEAR Protocol",
-   "rang_capitalisation": 24
+   "symbole": "VVV",
+   "nom": "Venice Token",
+   "rang_capitalisation": 44
   }
  ],
  "sources": [
@@ -3263,247 +3267,246 @@
  "resume": {
   "chauds": [
    "PLTR",
+   "NVDA",
    "MU",
-   "GOOGL",
    "PANW",
-   "CSCO"
+   "GOOGL"
   ],
   "precoces": [],
   "vigilance": [
-   "CSCO",
-   "FTNT",
+   "S",
    "PANW"
   ],
   "idees": []
  },
- "genere": "2026-12-30T07:32-05:00",
+ "genere": "2026-12-30T20:24-05:00",
  "reddit_top": [
   {
    "rank": 1,
    "ticker": "SPY",
    "name": "SPDR S&amp;P 500 ETF Trust",
-   "mentions": 289,
-   "upvotes": 669,
+   "mentions": 283,
+   "upvotes": 733,
    "rank_24h": 1,
-   "mentions_24h": 245
+   "mentions_24h": 288
   },
   {
    "rank": 2,
-   "ticker": "MU",
-   "name": "Micron Technology",
-   "mentions": 230,
-   "upvotes": 548,
+   "ticker": "NVDA",
+   "name": "NVIDIA",
+   "mentions": 161,
+   "upvotes": 326,
    "rank_24h": 3,
-   "mentions_24h": 87
+   "mentions_24h": 128
   },
   {
    "rank": 3,
-   "ticker": "NVDA",
-   "name": "NVIDIA",
-   "mentions": 117,
-   "upvotes": 273,
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "mentions": 154,
+   "upvotes": 303,
    "rank_24h": 2,
-   "mentions_24h": 144
+   "mentions_24h": 211
   },
   {
    "rank": 4,
    "ticker": "QQQ",
    "name": "Invesco QQQ ETF",
-   "mentions": 70,
-   "upvotes": 177,
-   "rank_24h": 5,
-   "mentions_24h": 38
+   "mentions": 109,
+   "upvotes": 253,
+   "rank_24h": 6,
+   "mentions_24h": 65
   },
   {
    "rank": 5,
-   "ticker": "GOOGL",
-   "name": "Alphabet (Google)",
-   "mentions": 69,
-   "upvotes": 151,
-   "rank_24h": 10,
-   "mentions_24h": 21
+   "ticker": "SPCX",
+   "name": "SpaceX",
+   "mentions": 54,
+   "upvotes": 318,
+   "rank_24h": 8,
+   "mentions_24h": 38
   },
   {
    "rank": 6,
-   "ticker": "GOOG",
-   "name": "Alphabet (Google)",
-   "mentions": 56,
-   "upvotes": 116,
-   "rank_24h": 17,
-   "mentions_24h": 16
+   "ticker": "PLTR",
+   "name": "Palantir",
+   "mentions": 50,
+   "upvotes": 209,
+   "rank_24h": 12,
+   "mentions_24h": 25
   },
   {
    "rank": 7,
-   "ticker": "CD",
-   "name": "Chindata",
-   "mentions": 45,
-   "upvotes": 324,
-   "rank_24h": 58,
-   "mentions_24h": 5
+   "ticker": "DTE",
+   "name": "DTE Energy",
+   "mentions": 46,
+   "upvotes": 416,
+   "rank_24h": 9,
+   "mentions_24h": 32
   },
   {
    "rank": 8,
-   "ticker": "VOO",
-   "name": "Vanguard S&amp;P 500 ETF",
-   "mentions": 43,
-   "upvotes": 219,
-   "rank_24h": 38,
-   "mentions_24h": 6
-  },
-  {
-   "rank": 9,
-   "ticker": "SPCX",
-   "name": "SpaceX",
-   "mentions": 38,
-   "upvotes": 369,
-   "rank_24h": 27,
+   "ticker": "PANW",
+   "name": "Palo Alto Networks",
+   "mentions": 44,
+   "upvotes": 157,
+   "rank_24h": 43,
    "mentions_24h": 9
   },
   {
+   "rank": 9,
+   "ticker": "CD",
+   "name": "Chindata",
+   "mentions": 36,
+   "upvotes": 369,
+   "rank_24h": 11,
+   "mentions_24h": 31
+  },
+  {
    "rank": 10,
-   "ticker": "XRX",
-   "name": "Xerox",
-   "mentions": 37,
-   "upvotes": 56,
-   "rank_24h": 4,
+   "ticker": "GOOG",
+   "name": "Alphabet (Google)",
+   "mentions": 29,
+   "upvotes": 64,
+   "rank_24h": 7,
    "mentions_24h": 57
   },
   {
    "rank": 11,
-   "ticker": "IT",
-   "name": "Gartner",
-   "mentions": 28,
-   "upvotes": 62,
-   "rank_24h": 23,
-   "mentions_24h": 9
+   "ticker": "GOOGL",
+   "name": "Alphabet (Google)",
+   "mentions": 27,
+   "upvotes": 80,
+   "rank_24h": 5,
+   "mentions_24h": 70
   },
   {
    "rank": 12,
-   "ticker": "PLTR",
-   "name": "Palantir",
-   "mentions": 27,
-   "upvotes": 53,
-   "rank_24h": 36,
-   "mentions_24h": 5
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "mentions": 25,
+   "upvotes": 170,
+   "rank_24h": 27,
+   "mentions_24h": 8
   },
   {
    "rank": 13,
-   "ticker": "DTE",
-   "name": "DTE Energy",
-   "mentions": 26,
-   "upvotes": 70,
-   "rank_24h": 7,
-   "mentions_24h": 33
+   "ticker": "AMD",
+   "name": "AMD",
+   "mentions": 25,
+   "upvotes": 67,
+   "rank_24h": 13,
+   "mentions_24h": 24
   },
   {
    "rank": 14,
-   "ticker": "SNDK",
-   "name": "Sandisk",
-   "mentions": 20,
-   "upvotes": 52,
-   "rank_24h": 24,
-   "mentions_24h": 10
+   "ticker": "ET",
+   "name": "Energy Transfer Partners",
+   "mentions": 25,
+   "upvotes": 33,
+   "rank_24h": 15,
+   "mentions_24h": 18
   },
   {
    "rank": 15,
-   "ticker": "ET",
-   "name": "Energy Transfer Partners",
-   "mentions": 19,
-   "upvotes": 41,
-   "rank_24h": 13,
-   "mentions_24h": 16
+   "ticker": "BB",
+   "name": "BlackBerry",
+   "mentions": 24,
+   "upvotes": 34,
+   "rank_24h": 353,
+   "mentions_24h": 1
   }
  ],
  "stocktwits_top": [
   {
    "rank": 1,
-   "symbol": "CCL",
-   "title": "Carnival Corp",
-   "watchlist": 89457
+   "symbol": "BTC.X",
+   "title": "Bitcoin",
+   "watchlist": 695516
   },
   {
    "rank": 2,
-   "symbol": "JLHL",
-   "title": "Julong Holding Ltd. - Ordinary Shares - Class A",
-   "watchlist": 1077
+   "symbol": "PLTR",
+   "title": "Palantir Technologies Inc",
+   "watchlist": 326592
   },
   {
    "rank": 3,
-   "symbol": "NCLH",
-   "title": "Norwegian Cruise Line Holdings Ltd",
-   "watchlist": 39650
+   "symbol": "ETH.X",
+   "title": "Ethereum",
+   "watchlist": 345816
   },
   {
    "rank": 4,
-   "symbol": "USAR",
-   "title": "USA Rare Earth Inc",
-   "watchlist": 23230
+   "symbol": "S",
+   "title": "SentinelOne Inc",
+   "watchlist": 33276
   },
   {
    "rank": 5,
-   "symbol": "RCL",
-   "title": "Royal Caribbean Group",
-   "watchlist": 30022
+   "symbol": "COIN",
+   "title": "Coinbase Global Inc",
+   "watchlist": 139420
   },
   {
    "rank": 6,
-   "symbol": "SHAZ",
-   "title": "SharonAI Holdings Inc. - Ordinary Shares - Class A",
-   "watchlist": 2348
+   "symbol": "MSTR",
+   "title": "Strategy",
+   "watchlist": 85468
   },
   {
    "rank": 7,
-   "symbol": "STRL",
-   "title": "Sterling Construction Company, Inc.",
-   "watchlist": 3759
+   "symbol": "IREN",
+   "title": "IREN Limited",
+   "watchlist": 57036
   },
   {
    "rank": 8,
-   "symbol": "AKAM",
-   "title": "Akamai Technologies Inc",
-   "watchlist": 7521
+   "symbol": "JLHL",
+   "title": "Julong Holding Ltd. - Ordinary Shares - Class A",
+   "watchlist": 1191
   },
   {
    "rank": 9,
-   "symbol": "FTNT",
-   "title": "Fortinet Inc",
-   "watchlist": 14079
+   "symbol": "TOSHI.X",
+   "title": "Toshi",
+   "watchlist": 5823
   },
   {
    "rank": 10,
-   "symbol": "BUG",
-   "title": "Global X Funds - Global X Cybersecurity ETF",
-   "watchlist": 2281
+   "symbol": "PANW",
+   "title": "Palo Alto Networks Inc",
+   "watchlist": 42434
   },
   {
    "rank": 11,
-   "symbol": "PLTR",
-   "title": "Palantir Technologies Inc",
-   "watchlist": 326490
+   "symbol": "CRWD",
+   "title": "Crowdstrike Holdings Inc",
+   "watchlist": 66196
   },
   {
    "rank": 12,
-   "symbol": "GBPUSD",
-   "title": "British Pound / US Dollar",
-   "watchlist": 14682
+   "symbol": "BMNR",
+   "title": "BitMine Immersion Technologies Inc",
+   "watchlist": 29626
   },
   {
    "rank": 13,
-   "symbol": "CSCO",
-   "title": "Cisco Systems, Inc.",
-   "watchlist": 63090
+   "symbol": "SUI.X",
+   "title": "Sui",
+   "watchlist": 11657
   },
   {
    "rank": 14,
-   "symbol": "XAUUSD",
-   "title": "Gold U.S. Dollar",
-   "watchlist": 18347
+   "symbol": "STRK.X",
+   "title": "Starknet",
+   "watchlist": 1922
   },
   {
    "rank": 15,
-   "symbol": "IBB",
-   "title": "iShares Biotechnology ETF",
-   "watchlist": 23861
+   "symbol": "ZEC.X",
+   "title": "Zcash",
+   "watchlist": 13587
   }
  ]
 }
